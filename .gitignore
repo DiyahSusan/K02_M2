@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.gguf
+*.bin
+*.safetensors
+*.pt
+indeks/
+.DS_Store
