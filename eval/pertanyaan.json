@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Q01",
+    "jenis": "cq",
+    "pertanyaan": "Telur dadar dengan skor langkah 98, 30, dan 100 mendapat medali apa?",
+    "jawaban_benar": "Perunggu",
+    "aturan_terkait": ["R7", "R9"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q02",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa harga bahan untuk membuat omurice?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  }
+]
