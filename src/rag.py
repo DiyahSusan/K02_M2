@@ -1,6 +1,7 @@
 import config
 import llm
 import retrieval
+import json
 
 def ambil_chunk(pertanyaan, chunks, k=config.JUMLAH_CHUNK):
     """
@@ -29,8 +30,42 @@ def buat_jawaban(pertanyaan, chunk_terambil):
 
     Prompt dan cara memastikan sitasi serta ID aturan valid ditentukan oleh kelompok.
     """
-    raise NotImplementedError("buat_jawaban belum diimplementasikan")
+    if not chunk_terambil:
+        return {
+            "jawaban": "Tidak ada bukti yang tersedia", 
+            "abstain": True, 
+            "sitasi": [], 
+            "langkah_penalaran": [],
+        }
+    
+    konteks = "\n\n".join(f"[{c['id']}]\n{c['teks']}" for c in chunk_terambil)
+    respons_teks = llm.chat(
+        '''
+        Jawab hanya dari konteks yang diberikan. 
+        Keluaran berupa json dengan kolom berikut.
+        jawaban             teks jawaban, atau alasan penolakan jika abstain
+        abstain             True jika bukti di chunk tidak cukup
+        sitasi              list ID chunk yang mendukung jawaban
+        langkah_penalaran   list dict berisi "klaim", "sitasi", dan "aturan"
+        ''', 
+        
+        f'''
+        Konteks: {konteks}.
+        Jawab pertanyaan berikut: {pertanyaan}
+        '''
+        , format_json=True)
 
+    try:
+        data = json.loads(respons_teks)
+    except json.JSONDecodeError:
+        return {
+            "jawaban": "Kesalahan pada parsing respons JSON", 
+            "abstain": True, 
+            "sitasi": [], 
+            "langkah_penalaran": [],
+        }
+    
+    return data # TODO: sanitasi output
 
 def jawab_tanpa_retrieval(pertanyaan):
     return llm.chat(
