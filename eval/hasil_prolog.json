@@ -1,0 +1,248 @@
+[
+  {
+    "id": "Q01",
+    "kueri": "classify(player_a, gm_norm_qualified)",
+    "hasil": "true",
+    "kueri_pendukung": [
+      {
+        "kueri": "effective_norm_games(player_a, Total)",
+        "hasil": "Total = 27"
+      },
+      {
+        "kueri": "triple(player_a, peak_rating, Rating)",
+        "hasil": "Rating = 2520"
+      }
+    ],
+    "jawaban_prolog": "Ya, Pemain A memenuhi syarat kualifikasi gelar Grandmaster (GM) melalui jalur norma karena memiliki 27 partai norma efektif dan rating puncak 2520 (>= 2500).",
+    "benar": true,
+    "catatan": "Prolog menghasilkan 3 kali 'true' karena player_a memiliki 3 norma GM yang masing-masing berhasil membuktikan has_norm_for_title."
+  },
+  {
+    "id": "Q02",
+    "kueri": "classify(player_f, gm_conditional_holder)",
+    "hasil": "true",
+    "kueri_pendukung": [
+      {
+        "kueri": "triple(player_f, peak_rating, Rating)",
+        "hasil": "Rating = 2250"
+      },
+      {
+        "kueri": "direct_rating(title_gm, Min)",
+        "hasil": "Min = 2300"
+      }
+    ],
+    "jawaban_prolog": "Pemain F menerima gelar Grandmaster (GM) bersyarat (conditional) karena meraih gelar langsung GM tetapi rating puncaknya 2250 (< 2300).",
+    "benar": true,
+    "catatan": "Terbukti memenuhi aturan r7 (gm_conditional_holder)."
+  },
+  {
+    "id": "Q03",
+    "kueri": "classify(player_f, final_direct_title_holder)",
+    "hasil": "false",
+    "kueri_pendukung": [
+      {
+        "kueri": "why_not(classify(player_f, final_direct_title_holder), A)",
+        "hasil": "A = [gagal(r8, final_direct_award(award_f_gm))]"
+      },
+      {
+        "kueri": "alasan_gagal(final_direct_award(award_f_gm), A2)",
+        "hasil": "A2 = [gagal(r8, 2250>=2300)]"
+      }
+    ],
+    "jawaban_prolog": "Tidak, gelar langsung GM milik Pemain F belum bersifat final karena rating puncaknya 2250 belum mencapai ambang batas 2300.",
+    "benar": true,
+    "catatan": "Evaluasi aturan r8 gagal karena pembuktian syarat rating 2250 >= 2300 bernilai false."
+  },
+  {
+    "id": "Q04",
+    "kueri": "classify(player_d, gm_norm_qualified)",
+    "hasil": "false",
+    "kueri_pendukung": [
+      {
+        "kueri": "why_not(classify(player_d, gm_norm_qualified), A)",
+        "hasil": "A = [gagal(r2, sufficient_norm_games(player_d))]"
+      },
+      {
+        "kueri": "effective_norm_games(player_d, Total)",
+        "hasil": "Total = 26"
+      },
+      {
+        "kueri": "alasan_gagal(sufficient_norm_games(player_d), A2)",
+        "hasil": "A2 = [gagal(r3, 26>=27)]"
+      }
+    ],
+    "jawaban_prolog": "Tidak, Pemain D tidak memenuhi total 27 partai karena hanya mengumpulkan 26 partai efektif akibat batas kompensasi bye satu kali (gagal pada sufficient_norm_games).",
+    "benar": true,
+    "catatan": "Kueri alternatif classify(player_d, insufficient_norm_games_player) memicu Unknown procedure karena kelas tersebut dihapus pada commit 7a32f93. Menggunakan why_not membuktikan kegagalan tepat pada r3 (26 >= 27)."
+  },
+  {
+    "id": "Q05",
+    "kueri": "classify(player_i, gm_norm_qualified)",
+    "hasil": "false",
+    "kueri_pendukung": [
+      {
+        "kueri": "classify(player_i, fair_play_violator)",
+        "hasil": "true"
+      },
+      {
+        "kueri": "why_not(classify(player_i, gm_norm_qualified), A)",
+        "hasil": "A = [gagal(r2, sufficient_norm_games(player_i))]"
+      },
+      {
+        "kueri": "effective_norm_games(player_i, Total)",
+        "hasil": "Total = 18"
+      }
+    ],
+    "jawaban_prolog": "Tidak, gelar GM Pemain I tidak berlaku lagi karena terbukti sebagai pelanggar Fair Play dan normanya dicabut sehingga sisa partai hanya 18 (gagal sufficient_norm_games).",
+    "benar": true,
+    "catatan": "Pertanyaan asli menanyakan 'apakah gelarnya masih berlaku', tetapi kueri yang digunakan adalah gm_norm_qualified ('memenuhi syarat GM lewat norma'). Pemetaan ini merupakan interpretasi evaluasi: jika status kelayakan norma saat ini bernilai false setelah diskualifikasi, gelar dianggap gugur. Temuan implementasi: penolakan di kb.pl murni berasal dari r10 (norma dibuang via tainted_norm) yang menyebabkan total partai di r3 tidak mencukupi (18 < 27). Aturan r11 tidak ikut dipakai sama sekali dalam pembuktian gm_norm_qualified (baik saat r3 gagal maupun berhasil), karena r11 tidak ada di dalam r2 dan hanya mendefinisikan kelas terpisah at_risk_norm_award yang tidak dirujuk oleh aturan kelayakan gelar."
+  },
+  {
+    "id": "Q06",
+    "kueri": "classify(player_g, downgrade_eligible_im)",
+    "hasil": "true",
+    "kueri_pendukung": [
+      {
+        "kueri": "triple(player_g, peak_rating, Rating)",
+        "hasil": "Rating = 2210"
+      },
+      {
+        "kueri": "direct_rating(title_im, Min)",
+        "hasil": "Min = 2200"
+      }
+    ],
+    "jawaban_prolog": "Ya, Pemain G berhak dan diperbolehkan mengambil gelar International Master (IM) melalui mekanisme penurunan gelar (downgrade) karena rating 2210 memenuhi syarat minimum 2200.",
+    "benar": true,
+    "catatan": "Terbukti memenuhi aturan r9 (downgrade_eligible)."
+  },
+  {
+    "id": "Q07",
+    "kueri": "classify(player_c, wgm_final_holder)",
+    "hasil": "true",
+    "kueri_pendukung": [
+      {
+        "kueri": "triple(player_c, rdf_type, woman_player)",
+        "hasil": "true"
+      },
+      {
+        "kueri": "triple(player_c, peak_rating, Rating)",
+        "hasil": "Rating = 2121"
+      },
+      {
+        "kueri": "direct_rating(title_wgm, Min)",
+        "hasil": "Min = 2100"
+      }
+    ],
+    "jawaban_prolog": "Pemain C memperoleh gelar Woman Grandmaster (WGM) secara final karena merupakan pemain wanita dengan gelar langsung WGM dan rating 2121 (>= 2100).",
+    "benar": true,
+    "catatan": "Terbukti memenuhi aturan r8 (wgm_final_holder)."
+  },
+  {
+    "id": "Q08",
+    "kueri": "classify(player_b, gm_norm_qualified)",
+    "hasil": "false",
+    "kueri_pendukung": [
+      {
+        "kueri": "why_not(classify(player_b, gm_norm_qualified), A)",
+        "hasil": "A = [gagal(r2, sufficient_norm_games(player_b))]"
+      },
+      {
+        "kueri": "effective_norm_games(player_b, Total)",
+        "hasil": "Total = 26"
+      }
+    ],
+    "jawaban_prolog": "Tidak, Pemain B tidak memenuhi syarat partai aplikasi gelar GM karena norma dari turnamen 15 babak dipangkas menjadi 13 partai (r12), sehingga total partainya hanya 26 (gagal sufficient_norm_games).",
+    "benar": true,
+    "catatan": "Aturan r12 (cap_rounds) membatasi setiap turnamen maksimal 13 partai sehingga total partai 2 x 13 = 26, gagal pada batas minimal 27 di aturan r3."
+  },
+  {
+    "id": "Q09",
+    "kueri": "classify(player_k, gm_norm_qualified)",
+    "hasil": "false",
+    "kueri_pendukung": [
+      {
+        "kueri": "classify(player_k, fair_play_violator)",
+        "hasil": "true"
+      },
+      {
+        "kueri": "why_not(classify(player_k, gm_norm_qualified), A)",
+        "hasil": "A = [gagal(r2, sufficient_norm_games(player_k))]"
+      },
+      {
+        "kueri": "effective_norm_games(player_k, Total)",
+        "hasil": "Total = 18"
+      }
+    ],
+    "jawaban_prolog": "Tidak, gelar GM Pemain K tidak berlaku lagi setelah norma turnamen kedua dicabut akibat Fair Play sehingga sisa partainya menjadi 18 (gagal sufficient_norm_games).",
+    "benar": true,
+    "catatan": "Pertanyaan asli menanyakan keberlakuan gelar, dipetakan ke gm_norm_qualified sebagai proksi kelayakan gelar saat ini. Sama seperti Q05, inferensi false di kb.pl murni berasal dari r10 (tainted_norm) yang membuang norma turnamen kedua sehingga total partai di r3 tersisa 18. Aturan r11 tidak pernah dieksekusi dalam pembuktian gm_norm_qualified (baik saat r3 gagal maupun berhasil) karena r11 tidak ada di dalam definisi r2 dan hanya mendefinisikan kelas tersendiri (at_risk_norm_award)."
+  },
+  {
+    "id": "Q10",
+    "kueri": "classify(award_f_gm, norm_title_award)",
+    "hasil": "error",
+    "kueri_pendukung": [
+      {
+        "kueri": "classify(award_f_gm, direct_title_award)",
+        "hasil": "true"
+      }
+    ],
+    "jawaban_prolog": "Tidak dapat dievaluasi karena terjadi runtime error: Unknown procedure: norm_title_award/1.",
+    "benar": false,
+    "catatan": "Error terjadi karena aturan kepala norm_title_award/1 dihapus dari kb.pl pada commit 7a32f93 (refactor M1) sehingga meta-interpreter gagal memanggilnya sebagai predikat biasa. Dinilai false (salah) karena Prolog gagal memberikan jawaban klasifikasi atas kueri yang diajukan, meskipun kueri pendukung berhasil membuktikan award_f_gm adalah direct_title_award."
+  },
+  {
+    "id": "Q11",
+    "kueri": "classify(player_d, gm_norm_qualified)",
+    "hasil": "false",
+    "kueri_pendukung": [
+      {
+        "kueri": "why_not(classify(player_d, gm_norm_qualified), A)",
+        "hasil": "A = [gagal(r2, sufficient_norm_games(player_d))]"
+      },
+      {
+        "kueri": "effective_norm_games(player_d, Total)",
+        "hasil": "Total = 26"
+      }
+    ],
+    "jawaban_prolog": "Tidak, akumulasi partainya tidak mencapai ambang 27 partai karena kompensasi bye hanya berlaku satu kali per aplikasi gelar sehingga totalnya hanya 26.",
+    "benar": true,
+    "catatan": "Parafrase dari Q04; hasil kueri utama dan jejak why_not identik."
+  },
+  {
+    "id": "Q12",
+    "kueri": "classify(player_g, downgrade_eligible_im)",
+    "hasil": "true",
+    "kueri_pendukung": [
+      {
+        "kueri": "triple(player_g, peak_rating, Rating)",
+        "hasil": "Rating = 2210"
+      },
+      {
+        "kueri": "direct_rating(title_im, Min)",
+        "hasil": "Min = 2200"
+      }
+    ],
+    "jawaban_prolog": "Ya, pemain diizinkan mengajukan penurunan ke gelar IM karena rating puncaknya 2210 memenuhi batas minimum gelar langsung IM (2200).",
+    "benar": true,
+    "catatan": "Parafrase dari Q06; hasil identik melalui pembuktian aturan r9."
+  },
+  {
+    "id": "Q13",
+    "kueri": "classify(player_b, gm_norm_qualified)",
+    "hasil": "false",
+    "kueri_pendukung": [
+      {
+        "kueri": "why_not(classify(player_b, gm_norm_qualified), A)",
+        "hasil": "A = [gagal(r2, sufficient_norm_games(player_b))]"
+      },
+      {
+        "kueri": "effective_norm_games(player_b, Total)",
+        "hasil": "Total = 26"
+      }
+    ],
+    "jawaban_prolog": "Tidak, jumlah partai belum mencukupi untuk mengajukan gelar GM karena setiap norma dibatasi maksimal 13 partai sehingga total hanya 26.",
+    "benar": true,
+    "catatan": "Parafrase dari Q08; hasil identik melalui pemotongan aturan r12 dan pengecekan r3."
+  }
+]
