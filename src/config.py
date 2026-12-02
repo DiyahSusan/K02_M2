@@ -4,7 +4,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 OLLAMA_URL = "http://localhost:11434"
 MODEL_LLM = "qwen3:4b"
-MODEL_EMBEDDING = "nomic-embed-text"
+# MODEL_EMBEDDING = "nomic-embed-text"
+MODEL_EMBEDDING = "bge-m3"
 TEMPERATURE = 0
 TIMEOUT_DETIK = 300
 
