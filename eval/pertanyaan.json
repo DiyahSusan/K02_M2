@@ -2,17 +2,177 @@
   {
     "id": "Q01",
     "jenis": "cq",
-    "pertanyaan": "Telur dadar dengan skor langkah 98, 30, dan 100 mendapat medali apa?",
-    "jawaban_benar": "Perunggu",
-    "aturan_terkait": ["R7", "R9"],
+    "pertanyaan": "Pemain A memiliki rating tertinggi 2520 dan berhasil meraih norma GM dari tiga turnamen 9 babak tanpa mendapatkan bye atau menang WO. Apakah Pemain A memenuhi syarat untuk mendapatkan gelar GM melalui jalur norma?",
+    "jawaban_benar": "Ya, Pemain A memenuhi syarat gelar GM melalui jalur norma karena total partainya mencapai 27 partai (9 + 9 + 9) dan rating tertingginya 2520 sudah memenuhi ambang minimum 2500.",
+    "aturan_terkait": ["R2", "R3", "R4"],
     "sumber_terkait": ["S1", "S3"]
   },
   {
     "id": "Q02",
+    "jenis": "cq",
+    "pertanyaan": "Pemain F menjuarai sebuah turnamen yang memberikan gelar langsung GM, tetapi rating tertingginya baru mencapai 2250. Gelar apa yang diterima oleh Pemain F?",
+    "jawaban_benar": "Pemain F menerima gelar GM bersyarat (conditional GM) karena rating tertingginya sebesar 2250 masih di bawah ambang batas minimum 2300 untuk gelar langsung GM final.",
+    "aturan_terkait": ["R2", "R7", "R8"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q03",
+    "jenis": "cq",
+    "pertanyaan": "Pemain F memenangkan turnamen pemberi gelar langsung GM dengan rating tertinggi 2250. Apakah gelar langsung GM yang diterima Pemain F tersebut sudah bersifat final?",
+    "jawaban_benar": "Tidak, gelar langsung GM milik Pemain F belum bersifat final dan masih berstatus bersyarat karena rating tertingginya (2250) belum mencapai batas minimum 2300.",
+    "aturan_terkait": ["R7", "R8"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q04",
+    "jenis": "cq",
+    "pertanyaan": "Pemain D memiliki rating tertinggi 2540 dan mengumpulkan norma GM dari tiga turnamen 9 babak. Pada turnamen pertama dan kedua ia mendapat bye di satu babak tetapi 8 partai sisanya cukup untuk norma, sedangkan turnamen ketiga dimainkan penuh. Apakah Pemain D memenuhi syarat total minimal 27 partai?",
+    "jawaban_benar": "Tidak, Pemain D belum memenuhi syarat minimal 27 partai. Kompensasi norma 8 partai akibat bye pada turnamen 9 babak hanya boleh dipakai sekali per aplikasi gelar, sehingga satu turnamen terdampak bye dihitung 9 partai, turnamen terdampak bye lainnya tetap dihitung 8 partai, dan turnamen ketiga dihitung 9 partai. Total partainya hanya 26 partai (9 + 8 + 9).",
+    "aturan_terkait": ["R3", "R5", "R6"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q05",
+    "jenis": "cq",
+    "pertanyaan": "Pemain I memperoleh gelar GM melalui jalur norma dari tiga turnamen 9 babak, lalu terbukti melanggar aturan Fair Play di salah satu turnamen tersebut dan tidak memiliki gelar GM dari jalur lain. Apakah gelar GM milik Pemain I masih berlaku?",
+    "jawaban_benar": "Tidak, gelar GM milik Pemain I dicabut. Norma dari turnamen tempat pelanggaran dicabut sehingga total partai normanya tersisa 18 partai (27 - 9), yang kurang dari syarat minimum 27 partai. Karena pemain tidak memiliki gelar GM dari jalur lain, seluruh kondisi pencabutan gelar pada R11 terpenuhi.",
+    "aturan_terkait": ["R3", "R10", "R11"],
+    "sumber_terkait": ["S1", "S2", "S3"]
+  },
+  {
+    "id": "Q06",
+    "jenis": "cq",
+    "pertanyaan": "Pemain G memegang gelar GM bersyarat dan memiliki rating tertinggi 2210. Apakah Pemain G diperbolehkan mengambil gelar IM?",
+    "jawaban_benar": "Ya, Pemain G boleh mengambil gelar IM karena pemegang gelar bersyarat diperbolehkan mengambil gelar yang lebih rendah dalam kategori yang sama (open) jika memenuhi syarat rating minimal gelar langsung, yakni 2200 untuk IM.",
+    "aturan_terkait": ["R7", "R8", "R9"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q07",
+    "jenis": "cq",
+    "pertanyaan": "Pemain wanita C memenangkan turnamen gelar langsung yang memberikan gelar WGM dan memiliki rating tertinggi 2121. Gelar apa yang diperoleh Pemain C?",
+    "jawaban_benar": "Pemain C memperoleh gelar WGM secara final karena ia mengikuti turnamen gelar langsung WGM dan rating tertingginya (2121) sudah memenuhi ambang batas minimum 2100.",
+    "aturan_terkait": ["R2", "R8"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q08",
+    "jenis": "cq",
+    "pertanyaan": "Pemain B mengikuti dua turnamen secara penuh yang masing-masing terdiri atas 15 babak dan berhasil memperoleh norma GM di keduanya. Apakah Pemain B memenuhi syarat jumlah partai untuk aplikasi gelar GM?",
+    "jawaban_benar": "Tidak, karena norma dari turnamen yang lebih dari 13 babak hanya dihitung maksimal 13 partai. Total partai Pemain B menjadi 26 partai (13 + 13), sehingga belum memenuhi syarat minimal 27 partai.",
+    "aturan_terkait": ["R2", "R3", "R12"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q09",
+    "jenis": "cq",
+    "pertanyaan": "Pemain K memiliki gelar GM lewat norma dengan rating tertinggi 2510 dari tiga turnamen 9 babak (tanpa memiliki gelar GM dari jalur lain). Di turnamen pertama ia mendapat satu bye tetapi 8 partainya cukup untuk norma, sedangkan turnamen kedua dan ketiga dimainkan penuh. Jika kemudian Pemain K terbukti melanggar Fair Play di turnamen kedua, apakah gelar GM miliknya masih berlaku?",
+    "jawaban_benar": "Tidak, gelar GM milik Pemain K dicabut. Awalnya turnamen pertama dihitung 9 partai dengan aturan kompensasi sehingga totalnya 27 partai (9 + 9 + 9). Namun, setelah norma turnamen kedua dicabut akibat pelanggaran Fair Play, sisa partainya menjadi 18 partai (9 + 9) sehingga tidak lagi memenuhi batas minimum 27 partai, dan karena ia tidak memiliki gelar GM dari jalur lain, gelarnya dicabut sesuai R11.",
+    "aturan_terkait": ["R3", "R5", "R6", "R10", "R11"],
+    "sumber_terkait": ["S1", "S2", "S3"]
+  },
+  {
+    "id": "Q10",
+    "jenis": "cq",
+    "pertanyaan": "Pemain F memperoleh gelar GM secara langsung dari sebuah turnamen gelar langsung. Apakah gelar tersebut dapat sekaligus dihitung sebagai gelar yang diperoleh melalui jalur norma?",
+    "jawaban_benar": "Tidak, karena jalur perolehan gelar langsung dan jalur norma bersifat terpisah dan saling lepas, sehingga satu perolehan gelar tidak dapat sekaligus dihitung melalui kedua jalur tersebut.",
+    "aturan_terkait": ["R2"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q11",
+    "jenis": "parafrase",
+    "pertanyaan": "Seorang pecatur berating puncak 2540 mengumpulkan tiga norma GM dari turnamen 9 babak; pada dua turnamen pertama ia hanya memainkan 8 partai akibat bye namun hasilnya cukup untuk norma, sementara turnamen ketiga ia bermain penuh 9 babak. Bisakah akumulasi partainya dianggap sudah mencapai ambang 27 partai?",
+    "jawaban_benar": "Tidak, total partainya hanya mencapai 26 partai (9 + 8 + 9). Kompensasi turnamen 9 babak dengan 8 partai akibat bye hanya dapat digunakan satu kali dalam satu aplikasi gelar, sehingga hanya satu dari dua turnamen terdampak bye yang dihitung 9 partai, sedangkan yang satunya tetap dihitung 8 partai dan turnamen ketiga dihitung 9 partai.",
+    "aturan_terkait": ["R3", "R5", "R6"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q12",
+    "jenis": "parafrase",
+    "pertanyaan": "Apabila seorang pemain sedang memegang status gelar GM bersyarat dan pernah menyentuh rating 2210, apakah ia diizinkan mengajukan penurunan ke gelar IM?",
+    "jawaban_benar": "Ya, ia diizinkan mengambil gelar IM karena berada dalam kategori open yang sama dengan GM dan rating tertingginya (2210) sudah melewati ambang minimum gelar langsung IM sebesar 2200.",
+    "aturan_terkait": ["R7", "R8", "R9"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q13",
+    "jenis": "parafrase",
+    "pertanyaan": "Jika seorang pemain meraih dua norma GM dari dua kompetisi berdurasi masing-masing 15 babak yang diikuti secara penuh, apakah jumlah partainya sudah mencukupi untuk mengajukan gelar GM?",
+    "jawaban_benar": "Tidak, karena setiap norma dari turnamen berdurasi lebih dari 13 babak dibatasi perhitungannya menjadi 13 partai saja, sehingga totalnya baru 26 partai (13 + 13) dan kurang dari syarat minimum 27 partai.",
+    "aturan_terkait": ["R2", "R3", "R12"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q14",
+    "jenis": "twist",
+    "pertanyaan": "Pemain M memperoleh gelar GM melalui jalur norma dari empat turnamen 9 babak (total 36 partai) dan kemudian terbukti melanggar aturan Fair Play di salah satu turnamen tersebut. Bagaimana status norma di turnamen pelanggaran tersebut serta status gelar GM milik Pemain M?",
+    "jawaban_benar": "Norma dari turnamen tempat pelanggaran Fair Play dicabut (R10), tetapi gelar GM milik Pemain M tetap berlaku dan tidak dicabut. Setelah dikurangi satu norma 9 babak, total partai norma valid Pemain M masih tersisa 27 partai (36 - 9), sehingga masih memenuhi syarat minimal 27 partai (R3) dan tidak memenuhi kondisi pencabutan gelar pada R11.",
+    "aturan_terkait": ["R3", "R10", "R11"],
+    "sumber_terkait": ["S1", "S2", "S3"]
+  },
+  {
+    "id": "Q15",
+    "jenis": "twist",
+    "pertanyaan": "Pemain N memiliki gelar IM yang diperoleh lewat jalur norma dari tiga turnamen 9 babak, sekaligus juga memiliki gelar IM melalui jalur gelar langsung. Jika Pemain N terbukti melanggar Fair Play di salah satu turnamen normanya sehingga sisa partai normanya tinggal 18 partai, apakah gelar IM miliknya dicabut?",
+    "jawaban_benar": "Tidak, gelar IM milik Pemain N tidak dicabut meskipun norma dari turnamen pelanggaran dicabut dan sisa partai normanya kurang dari 27. Berdasarkan House Rules S2 (R11), pencabutan gelar jalur norma hanya berlaku apabila pemain tidak memiliki gelar yang sama melalui jalur lain. Karena Pemain N memiliki gelar IM melalui jalur gelar langsung, gelar IM miliknya tetap sah.",
+    "aturan_terkait": ["R2", "R3", "R10", "R11"],
+    "sumber_terkait": ["S1", "S2", "S3"]
+  },
+  {
+    "id": "Q16",
+    "jenis": "twist",
+    "pertanyaan": "Apabila seorang pemain pemegang gelar GM jalur norma terbukti melanggar Fair Play di salah satu turnamen aplikasinya, apakah penentuan pencabutan gelarnya mengikuti mekanisme diskresi Qualification Commission (Pasal 0.4.4 FIDE) atau berdasarkan syarat total sisa partai norma?",
+    "jawaban_benar": "Berdasarkan syarat total sisa partai norma dan ketentuan House Rules S2 (R10 dan R11), karena House Rules secara khusus menggantikan Pasal 0.4.4 regulasi resmi FIDE. Norma pada turnamen pelanggaran dicabut, lalu gelar jalur norma hanya dicabut jika sisa partai norma menjadi kurang dari 27 dan pemain tidak memiliki gelar yang sama dari jalur lain.",
+    "aturan_terkait": ["R3", "R10", "R11"],
+    "sumber_terkait": ["S1", "S2", "S3"]
+  },
+  {
+    "id": "Q17",
     "jenis": "tak_terjawab",
-    "pertanyaan": "Berapa harga bahan untuk membuat omurice?",
+    "pertanyaan": "Berapa besar biaya pendaftaran (fee) dalam Euro yang harus dibayarkan federasi nasional kepada FIDE untuk mengajukan aplikasi gelar Grandmaster (GM)?",
     "jawaban_benar": "abstain",
     "aturan_terkait": [],
     "sumber_terkait": []
+  },
+  {
+    "id": "Q18",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Apa saja persyaratan rating dan pengalaman turnamen yang harus dipenuhi untuk memperoleh gelar International Arbiter (IA) dari FIDE?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q19",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Peringkat juara ke berapa yang harus dicapai seorang pemain pada Kejuaraan Dunia Catur Junior U-20 agar memperoleh gelar langsung GM berdasarkan Table for Direct Titles FIDE?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": []
+  },
+  {
+    "id": "Q20",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Pemain P memiliki gelar GM lewat norma (rating puncak 2510, tanpa memiliki gelar GM dari jalur lain) yang diraih dari tiga turnamen: T1 berdurasi 15 babak dimainkan penuh, T2 berdurasi 9 babak dengan 8 partai dimainkan akibat bye namun hasilnya cukup untuk norma, dan T3 berdurasi 9 babak dimainkan penuh. Jika kemudian Pemain P terbukti melanggar Fair Play di T3, apakah gelar GM-nya masih berlaku?",
+    "jawaban_benar": "Tidak, gelar GM Pemain P dicabut. Sebelum pelanggaran, T1 dibatasi 13 partai (R12), T2 dihitung 9 partai lewat kompensasi bye sekali pakai (R5, R6), dan T3 dihitung 9 partai sehingga totalnya 31 partai. Setelah norma T3 dicabut akibat pelanggaran Fair Play (R10), sisa partainya menjadi 22 partai (13 + 9), kurang dari syarat minimal 27 partai (R3). Karena Pemain P tidak memiliki gelar GM dari jalur lain, gelarnya dicabut sesuai R11.",
+    "aturan_terkait": ["R3", "R5", "R6", "R10", "R11", "R12"],
+    "sumber_terkait": ["S1", "S2", "S3"]
+  },
+  {
+    "id": "Q21",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Seorang pemain catur kategori open memiliki rating puncak 2250 dan telah memainkan lebih dari 30 partai ber-rating. Bandingkan kelayakannya untuk memperoleh gelar FM melalui jalur rating dibandingkan dengan kelayakannya mengambil gelar IM atau FM secara final apabila ia berstatus pemegang gelar GM bersyarat.",
+    "jawaban_benar": "Melalui jalur rating, ia belum memenuhi syarat gelar FM karena ambang batasnya adalah 2300 (hanya memenuhi CM sebesar 2200). Namun, sebagai pemegang gelar GM bersyarat, ia boleh mengambil gelar lebih rendah di kategori open secara final, yakni IM (ambang gelar langsung 2200) maupun FM (ambang gelar langsung 2100), karena rating 2250 sudah melampaui kedua batas tersebut.",
+    "aturan_terkait": ["R1", "R7", "R8", "R9"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q22",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Pemain wanita S memiliki rating tertinggi 2250. Bandingkan peluangnya meraih gelar WGM secara final melalui dua skenario: (a) ia menjuarai turnamen pemberi gelar langsung WGM, atau (b) ia meraih dua norma WGM secara penuh dari dua turnamen yang masing-masing berdurasi 14 babak.",
+    "jawaban_benar": "Pada skenario (a), ia langsung memperoleh gelar WGM secara final karena rating 2250 sudah melebihi ambang minimum gelar langsung WGM sebesar 2100 (R8). Pada skenario (b), ia tidak memenuhi syarat karena dua alasan: setiap turnamen 14 babak dibatasi maksimal 13 partai sehingga totalnya hanya 26 partai (13 + 13) dan kurang dari 27 partai (R12, R3), serta rating 2250 masih di bawah ambang minimum jalur norma WGM sebesar 2300 (R4).",
+    "aturan_terkait": ["R2", "R3", "R4", "R8", "R12"],
+    "sumber_terkait": ["S1", "S3"]
   }
 ]
