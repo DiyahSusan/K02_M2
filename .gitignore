@@ -9,3 +9,4 @@ __pycache__/
 *.pt
 indeks/
 .DS_Store
+.cache/

@@ -7,7 +7,7 @@ import config
 
 POLA_ID_CHUNK = re.compile(r"^S\d+_c\d+$")
 
-MAKS_CHAR = 1200     
+MAKS_CHAR = 1200      
 MAKS_ANNEX = 1600     
 MIN_CHAR = 250        
 
@@ -258,8 +258,7 @@ def _judul_ke_depan(blok):
         if tunda:
             b = tunda + "\n" + b
             tunda = ""
-        satu_baris = "\n" not in b
-        judul = satu_baris and len(b) <= 200 and POLA_JUDUL_S1.match(b)
+        judul = len(b) <= 200 and all(POLA_JUDUL_S1.match(x) for x in b.split("\n"))
         judul_annex = b.startswith("Annex") and len(b) <= 400
         ada_depan = i + 1 < len(blok)
         if ada_depan and (judul or judul_annex):
@@ -273,15 +272,22 @@ def _judul_ke_depan(blok):
     return hasil
 
 
+def _banyak_angka(blok):
+    digit = sum(ch.isdigit() for ch in blok) / max(len(blok), 1)
+    return digit > 0.15 or blok.count(" | ") >= 3
+
+
 def _gabung_blok_kecil(blok, maks, minimum):
     hasil = []
     for b in blok:
-        if (hasil and not _mandiri(b) and not _mandiri(hasil[-1])
-                and (len(hasil[-1]) < minimum or len(b) < minimum)
-                and len(hasil[-1]) + len(b) + 1 <= maks):
-            hasil[-1] += "\n" + b
-        else:
-            hasil.append(b)
+        if hasil and not _mandiri(b) and not _mandiri(hasil[-1]) and len(hasil[-1]) + len(b) + 1 <= maks:
+            sebelum_kecil = len(hasil[-1]) < minimum
+            sesudah_kecil = len(b) < minimum
+            if (sebelum_kecil and not _banyak_angka(b)) or (
+                    sesudah_kecil and not _banyak_angka(hasil[-1])):
+                hasil[-1] += "\n" + b
+                continue
+        hasil.append(b)
     return hasil
 
 
