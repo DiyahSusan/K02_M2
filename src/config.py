@@ -3,7 +3,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 OLLAMA_URL = "http://localhost:11434"
-MODEL_LLM = "qwen3:4b"
+MODEL_LLM = "qwen3:4b-instruct-2507-q4_K_M"
 # MODEL_EMBEDDING = "nomic-embed-text"
 MODEL_EMBEDDING = "bge-m3"
 TEMPERATURE = 0
