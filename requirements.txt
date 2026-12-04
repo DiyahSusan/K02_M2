@@ -1,2 +1,18 @@
-requests>=2.31
-pdfplumber
+# Diuji dengan Python 3.12.16. Minimal Python 3.10.
+# Model dijalankan lewat Ollama, bukan library Python; lihat README.
+
+# Dependensi langsung
+requests==2.34.2
+pdfplumber==0.11.11
+
+# Dependensi turunan (hasil pip freeze)
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+cryptography==51.0.0
+idna==3.20
+pdfminer.six==20260107
+pillow==13.0.0
+pycparser==3.12
+pypdfium2==5.15.2
+urllib3==2.8.0
