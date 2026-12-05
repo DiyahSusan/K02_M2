@@ -15,7 +15,7 @@ Repositori ini dibangun dari [IF4070 RAG Starter Kit](https://github.com/wigaand
 | Model Qwen | `qwen3:4b-instruct-2507-q4_K_M` (Qwen3-4B-Instruct-2507, 4 miliar parameter, kuantisasi Q4_K_M) |
 | Model embedding | `bge-m3` (melalui Ollama) |
 | Konfigurasi | `temperature = 0`, 5 chunk terambil per pertanyaan |
-| Tautan video | *(diisi setelah video diunggah ke Google Drive)* |
+| Tautan video | [Link](https://drive.google.com/file/d/1skw30bl0gVGtgV17f4wktMdgN9FEqdME/view?usp=sharing) |
 
 | NIM | Nama | Peran |
 | --- | --- | --- |
@@ -100,19 +100,32 @@ Retrieval menggabungkan BM25 dan kemiripan embedding `bge-m3` dengan *reciprocal
 
 | Berkas | Isi |
 | --- | --- |
-| `eval/pertanyaan.json` | 22 pertanyaan evaluasi: 10 `cq`, 3 `parafrase`, 3 `twist`, 3 `tak_terjawab`, 3 `multi_sumber` |
+| `eval/pertanyaan.json` | 26 pertanyaan evaluasi: 10 `cq`, 4 `parafrase`, 3 `twist`, 3 `tak_terjawab`, 6 `multi_sumber` |
 | `eval/hasil_evaluasi.json` | Keluaran RAG dan Qwen tanpa retrieval untuk setiap pertanyaan, beserta penilaian manual kelompok |
 | `eval/hasil_prolog.json` | Baseline basis pengetahuan Prolog Milestone 1 untuk pertanyaan `cq` dan `parafrase` |
+| `eval/hasil_faithfulness.json` | Hasil uji faithfulness untuk 11 jawaban RAG yang benar dan bersitasi, beserta penilaian manual kelompok |
 
-<!-- TODO: tambahkan berkas hasil uji faithfulness setelah nama berkasnya disepakati. -->
+Seluruh eksperimen dijalankan pada commit `306bb64` (titik *freeze* kode, korpus, model, dan konfigurasi). Penilaian benar atau salah dilakukan secara manual oleh kelompok, bukan oleh model bahasa.
 
 ### Perbandingan RAG dan Qwen tanpa retrieval
 
 ```bash
 python src/evaluasi.py
+python src/evaluasi.py --hanya-baru   # hanya jalankan pertanyaan yang belum memiliki keluaran
 ```
 
 Skrip menjalankan setiap pertanyaan di `eval/pertanyaan.json` dengan dan tanpa retrieval, lalu menyimpan hasilnya ke `eval/hasil_evaluasi.json`. Kolom `benar_rag`, `benar_tanpa_retrieval`, `kategori_kesalahan`, dan `catatan` diisi secara manual oleh kelompok dan tetap dipertahankan ketika skrip dijalankan ulang. Jika pemanggilan model gagal untuk suatu pertanyaan, galatnya dicatat di kolom `galat_rag` atau `galat_tanpa_retrieval` dan evaluasi berlanjut ke pertanyaan berikutnya.
+
+Opsi `--hanya-baru` memakai ulang keluaran sistem yang sudah ada di `eval/hasil_evaluasi.json` dan hanya menjalankan pertanyaan baru. Pertanyaan Q23–Q26 ditambahkan setelah run pertama agar jumlah jawaban benar yang bersitasi mencukupi untuk uji faithfulness, lalu dijalankan dengan opsi ini pada commit yang sama.
+
+### Uji faithfulness
+
+```bash
+python src/uji_faithfulness.py                  # tampilkan kandidat: jawaban RAG yang dinilai benar dan memiliki sitasi
+python src/uji_faithfulness.py Q01 Q02 ...      # jalankan ulang dengan seluruh chunk yang disitasi dikecualikan
+```
+
+Skrip menjalankan ulang setiap pertanyaan terpilih dengan opsi yang setara dengan `python src/ask.py "..." --kecualikan <sitasi>`, lalu menyimpan jawaban awal, keluaran ulang, dan perintah `ask.py` yang setara ke `eval/hasil_faithfulness.json`. Kolom `sitasi_terbukti_dipakai` dan `catatan` diisi secara manual oleh kelompok. Kolom `jawaban_teks_berubah` hanya perbandingan teks otomatis sebagai bantuan, bukan penilaian.
 
 ### Baseline Prolog
 
@@ -136,6 +149,7 @@ src/
   format_keluaran.py   validasi format keluaran
   ask.py               antarmuka command line
   evaluasi.py          menjalankan seluruh pertanyaan evaluasi
+  uji_faithfulness.py  uji faithfulness dengan mengecualikan chunk yang disitasi
   uji_retrieval.py     uji recall retrieval
 data/
   sumber/              dokumen sumber S1–S3
