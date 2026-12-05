@@ -244,5 +244,23 @@
     "jawaban_prolog": "Tidak, jumlah partai belum mencukupi untuk mengajukan gelar GM karena setiap norma dibatasi maksimal 13 partai sehingga total hanya 26.",
     "benar": true,
     "catatan": "Parafrase dari Q08; hasil identik melalui pemotongan aturan r12 dan pengecekan r3."
+  },
+  {
+    "id": "Q25",
+    "kueri": "classify(player_f, gm_conditional_holder)",
+    "hasil": "true",
+    "kueri_pendukung": [
+      {
+        "kueri": "triple(player_f, peak_rating, Rating)",
+        "hasil": "Rating = 2250"
+      },
+      {
+        "kueri": "direct_rating(title_gm, Min)",
+        "hasil": "Min = 2300"
+      }
+    ],
+    "jawaban_prolog": "Pecatur menerima gelar Grandmaster (GM) bersyarat (conditional) karena meraih gelar langsung GM tetapi rating puncaknya 2250 (< 2300).",
+    "benar": true,
+    "catatan": "Parafrase dari Q02 (CQ2a); hasil identik melalui aturan r7."
   }
 ]

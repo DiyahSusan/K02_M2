@@ -1,0 +1,1573 @@
+[
+  {
+    "id": "Q01",
+    "jenis": "cq",
+    "pertanyaan": "Pemain A memiliki rating tertinggi 2520 dan berhasil meraih norma GM dari tiga turnamen 9 babak tanpa mendapatkan bye atau menang WO. Apakah Pemain A memenuhi syarat untuk mendapatkan gelar GM melalui jalur norma?",
+    "jawaban_benar": "Ya, Pemain A memenuhi syarat gelar GM melalui jalur norma karena total partainya mencapai 27 partai (9 + 9 + 9) dan rating tertingginya 2520 sudah memenuhi ambang minimum 2500.",
+    "aturan_terkait": [
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain A memiliki rating tertinggi 2520 dan berhasil meraih norma GM dari tiga turnamen 9 babak tanpa mendapatkan bye atau menang WO. Apakah Pemain A memenuhi syarat untuk mendapatkan gelar GM melalui jalur norma?",
+      "jawaban": "Pemain A memenuhi syarat untuk mendapatkan gelar GM melalui jalur norma karena memiliki rating 2520 yang memenuhi syarat untuk gelar GM dan telah meraih norma GM dari tiga turnamen 9 babak tanpa bye atau menang WO, serta memenuhi syarat komposisi lawan sesuai R5 dan R8.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c05",
+        "S1_c33",
+        "S3_c08",
+        "S3_c02"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain A memiliki rating 2520 yang memenuhi syarat untuk gelar GM sesuai tabel persyaratan norma per jumlah babak.",
+          "sitasi": [
+            "S1_c33"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Pemain A meraih norma GM dari tiga turnamen 9 babak tanpa bye atau menang WO, sehingga memenuhi syarat untuk norma 9 partai sesuai R5.",
+          "sitasi": [
+            "S3_c05"
+          ],
+          "aturan": "R5"
+        },
+        {
+          "klaim": "Gelar GM dapat diperoleh melalui jalur norma sesuai aturan R2.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c05",
+        "S3_c07",
+        "S1_c33",
+        "S3_c08",
+        "S3_c02"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak.  \n\nPemain A **tidak memenuhi syarat** untuk mendapatkan gelar GM melalui jalur norma, karena **norma GM** (Grandmaster norm) membutuhkan **minimal 10 babak** (bukan 9), dan **harus menang dalam 10 babak tersebut** (dengan atau tanpa bye).  \n\nJika Pemain A hanya bermain 9 babak, maka **tidak cukup** untuk memenuhi syarat norma GM.  \n\n**Jawaban: Tidak.**",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model salah menjawab 'Tidak' dan berhalusinasi bahwa norma GM membutuhkan minimal 10 babak. | RAG: Benar, kesimpulan afirmatif tepat bahwa Pemain A memenuhi syarat, meski terdapat ketidaktepatan atribusi aturan (merujuk R5 dan R8) akibat chunk R3 (S3_c03) dan R4 (S3_c04) tidak terambil pada retrieval."
+  },
+  {
+    "id": "Q02",
+    "jenis": "cq",
+    "pertanyaan": "Pemain F menjuarai sebuah turnamen yang memberikan gelar langsung GM, tetapi rating tertingginya baru mencapai 2250. Gelar apa yang diterima oleh Pemain F?",
+    "jawaban_benar": "Pemain F menerima gelar GM bersyarat (conditional GM) karena rating tertingginya sebesar 2250 masih di bawah ambang batas minimum 2300 untuk gelar langsung GM final.",
+    "aturan_terkait": [
+      "R2",
+      "R7",
+      "R8"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain F menjuarai sebuah turnamen yang memberikan gelar langsung GM, tetapi rating tertingginya baru mencapai 2250. Gelar apa yang diterima oleh Pemain F?",
+      "jawaban": "Pemain F mendapatkan gelar bersyarat GM karena belum mencapai rating minimal 2300 yang diperlukan untuk gelar langsung GM menurut aturan R8, meskipun meraih gelar langsung dalam turnamen.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c08",
+        "S3_c07"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Gelar GM diberikan secara langsung dalam turnamen, namun pemain belum mencapai rating minimal 2300 yang diperlukan untuk gelar langsung menurut R8.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Pemain yang meraih gelar langsung tetapi belum mencapai rating minimum akan mendapatkan gelar bersyarat menurut R7.",
+          "sitasi": [
+            "S3_c07"
+          ],
+          "aturan": "R7"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c08",
+        "S3_c07",
+        "S3_c02",
+        "S3_c01",
+        "S1_c05"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Pemain F mendapatkan gelar GM (Grandmaster), meskipun rating tertingginya hanya 2250.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model menjawab GM (final/penuh) dan mengabaikan status gelar bersyarat (conditional GM) untuk rating di bawah 2300. | RAG: Benar, model berhasil mengidentifikasi gelar bersyarat GM (conditional GM) dan ambang rating 2300 berdasarkan aturan R7 dan R8."
+  },
+  {
+    "id": "Q03",
+    "jenis": "cq",
+    "pertanyaan": "Pemain F memenangkan turnamen pemberi gelar langsung GM dengan rating tertinggi 2250. Apakah gelar langsung GM yang diterima Pemain F tersebut sudah bersifat final?",
+    "jawaban_benar": "Tidak, gelar langsung GM milik Pemain F belum bersifat final dan masih berstatus bersyarat karena rating tertingginya (2250) belum mencapai batas minimum 2300.",
+    "aturan_terkait": [
+      "R7",
+      "R8"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain F memenangkan turnamen pemberi gelar langsung GM dengan rating tertinggi 2250. Apakah gelar langsung GM yang diterima Pemain F tersebut sudah bersifat final?",
+      "jawaban": "Gelar langsung GM yang diterima Pemain F tidak bersifat final karena rating tertinggi yang dicapai (2250) belum mencapai batas minimal 2300 yang diperlukan untuk gelar final menurut aturan R8.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c08"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Gelar langsung GM diberikan secara final hanya jika pemain mencapai rating minimal 2300 sesuai aturan R8.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Pemain F hanya mencapai rating tertinggi 2250, yang kurang dari batas minimal 2300 untuk gelar GM.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c08",
+        "S3_c07",
+        "S3_c02",
+        "S3_c01",
+        "S1_c05"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak, gelar langsung GM yang diterima Pemain F belum bersifat final.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": "Model menjawab 'Tidak' dengan tepat sesuai inti pertanyaan bahwa gelar belum bersifat final. | RAG: Benar, model menjawab dengan tepat bahwa gelar belum bersifat final karena rating 2250 belum mencapai ambang batas 2300 (R8)."
+  },
+  {
+    "id": "Q04",
+    "jenis": "cq",
+    "pertanyaan": "Pemain D memiliki rating tertinggi 2540 dan mengumpulkan norma GM dari tiga turnamen 9 babak. Pada turnamen pertama dan kedua ia mendapat bye di satu babak tetapi 8 partai sisanya cukup untuk norma, sedangkan turnamen ketiga dimainkan penuh. Apakah Pemain D memenuhi syarat total minimal 27 partai?",
+    "jawaban_benar": "Tidak, Pemain D belum memenuhi syarat minimal 27 partai. Kompensasi norma 8 partai akibat bye pada turnamen 9 babak hanya boleh dipakai sekali per aplikasi gelar, sehingga satu turnamen terdampak bye dihitung 9 partai, turnamen terdampak bye lainnya tetap dihitung 8 partai, dan turnamen ketiga dihitung 9 partai. Total partainya hanya 26 partai (9 + 8 + 9).",
+    "aturan_terkait": [
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain D memiliki rating tertinggi 2540 dan mengumpulkan norma GM dari tiga turnamen 9 babak. Pada turnamen pertama dan kedua ia mendapat bye di satu babak tetapi 8 partai sisanya cukup untuk norma, sedangkan turnamen ketiga dimainkan penuh. Apakah Pemain D memenuhi syarat total minimal 27 partai?",
+      "jawaban": "Pemain D memenuhi syarat total minimal 27 partai karena dari tiga turnamen 9 babak, dua turnamen dengan bye menghasilkan norma dari 8 partai yang dihitung sebagai 9 partai (berdasarkan R5 dan S1_c13), dan satu turnamen penuh 9 partai, sehingga total partai yang dihitung adalah 9 + 9 + 9 = 27 partai.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c05",
+        "S1_c13",
+        "S3_c03"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain D memiliki norma dari tiga turnamen 9 babak.",
+          "sitasi": [
+            "S3_c05",
+            "S1_c13"
+          ],
+          "aturan": "R5"
+        },
+        {
+          "klaim": "Dua turnamen memiliki bye sehingga hanya 8 partai dimainkan, namun karena komposisi lawan memenuhi syarat, norma tersebut dihitung sebagai 9 partai sesuai R5 dan S1_c13.",
+          "sitasi": [
+            "S3_c05",
+            "S1_c13"
+          ],
+          "aturan": "R5"
+        },
+        {
+          "klaim": "Turnamen ketiga dimainkan penuh dengan 9 partai, sehingga dihitung sebagai 9 partai.",
+          "sitasi": [
+            "S1_c13"
+          ],
+          "aturan": "R3"
+        },
+        {
+          "klaim": "Total partai yang dihitung dari norma adalah 9 + 9 + 9 = 27 partai, yang memenuhi syarat minimal 27 partai untuk aplikasi gelar.",
+          "sitasi": [
+            "S3_c03"
+          ],
+          "aturan": "R3"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c05",
+        "S3_c03",
+        "S1_c13",
+        "S3_c12",
+        "S1_c37"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Ya, Pemain D memenuhi syarat total minimal 27 partai.\n\nPenjelasan:\n- Turnamen 1: 8 partai (karena 1 babak bye, total 9 babak, jadi 8 partai)\n- Turnamen 2: 8 partai (sama, 1 babak bye)\n- Turnamen 3: 9 partai (dimainkan penuh)\n\nTotal partai = 8 + 8 + 9 = 25 partai.\n\n25 < 27 → **Tidak memenuhi** syarat minimal 27 partai.\n\nJawaban: **Tidak, Pemain D tidak memenuhi syarat total minimal 27 partai.**",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "retrieval gagal",
+    "catatan": "Kasus ambigu: Kalimat pembuka menyatakan 'Ya', lalu di bagian akhir menyimpulkan 'Tidak' dengan perhitungan 25 partai (bukan 26 partai karena tidak mengetahui aturan kompensasi bye R5). Dinilai false karena inkonsistensi internal dan kesalahan aturan domain, namun dapat ditinjau ulang jika kelompok hanya menilai simpulan akhirnya. | RAG: Salah. Model menyimpulkan 'Ya' (27 partai) karena menganggap kedua turnamen bye dapat dikompensasi menjadi 9 partai. Kesalahan terjadi karena retrieval gagal mengambil chunk S3_c06 (aturan R6 tentang pembatasan kompensasi bye satu kali)."
+  },
+  {
+    "id": "Q05",
+    "jenis": "cq",
+    "pertanyaan": "Pemain I memperoleh gelar GM melalui jalur norma dari tiga turnamen 9 babak, lalu terbukti melanggar aturan Fair Play di salah satu turnamen tersebut dan tidak memiliki gelar GM dari jalur lain. Apakah gelar GM milik Pemain I masih berlaku?",
+    "jawaban_benar": "Tidak, gelar GM milik Pemain I dicabut. Norma dari turnamen tempat pelanggaran dicabut sehingga total partai normanya tersisa 18 partai (27 - 9), yang kurang dari syarat minimum 27 partai. Karena pemain tidak memiliki gelar GM dari jalur lain, seluruh kondisi pencabutan gelar pada R11 terpenuhi.",
+    "aturan_terkait": [
+      "R3",
+      "R10",
+      "R11"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain I memperoleh gelar GM melalui jalur norma dari tiga turnamen 9 babak, lalu terbukti melanggar aturan Fair Play di salah satu turnamen tersebut dan tidak memiliki gelar GM dari jalur lain. Apakah gelar GM milik Pemain I masih berlaku?",
+      "jawaban": "Gelar GM milik Pemain I tidak berlaku karena ia melanggar aturan Fair Play di salah satu turnamen yang menjadi bagian dari norma yang digunakan untuk mendapatkan gelar, sehingga norma tersebut dicabut sesuai aturan R10, dan karena jumlah partai dalam norma tersebut kurang dari 27 setelah pencabutan, ia tidak memenuhi syarat R3 untuk mendapatkan gelar, sehingga gelar GM yang diperoleh melalui norma akan dicabut sesuai aturan R11.",
+      "abstain": false,
+      "sitasi": [
+        "S2_c02",
+        "S2_c03",
+        "S3_c10",
+        "S3_c11"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain I memperoleh gelar GM melalui jalur norma dari tiga turnamen 9 babak.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pemain I terbukti melanggar aturan Fair Play di salah satu turnamen yang menjadi bagian dari norma tersebut.",
+          "sitasi": [
+            "S2_c02",
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Karena pelanggaran Fair Play, norma dari turnamen tersebut dicabut sesuai aturan R10.",
+          "sitasi": [
+            "S2_c02",
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Setelah pencabutan norma, jumlah partai kurang dari 27, sehingga tidak memenuhi syarat R3 untuk mendapatkan gelar.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R3"
+        },
+        {
+          "klaim": "Karena tidak memenuhi syarat R3 dan gelar diperoleh melalui norma, gelar GM akan dicabut sesuai aturan R11.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S2_c02",
+        "S3_c11",
+        "S3_c10",
+        "S3_c02"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Ya, gelar GM milik Pemain I masih berlaku.  \n\nAlasannya: Gelar GM diperoleh melalui jalur norma, dan kejadian pelanggaran aturan Fair Play tidak menghapus gelar tersebut, selama tidak ada keputusan resmi yang mencabut gelar tersebut. Pelanggaran Fair Play tidak secara otomatis menggugurkan gelar GM, terutama jika gelar tersebut diperoleh secara sah melalui jalur norma dan tidak ada keputusan penghukuman resmi yang menghapusnya.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model salah menjawab 'Ya' karena berpatokan pada pengetahuan umum dan tidak mengetahui aturan twist House Rules S2 (R10 dan R11). | RAG: Benar, model menyimpulkan secara tepat bahwa gelar GM dicabut dengan merujuk pencabutan norma akibat Fair Play (R10), kekurangan partai < 27 (R3), dan ketiadaan gelar dari jalur lain (R11)."
+  },
+  {
+    "id": "Q06",
+    "jenis": "cq",
+    "pertanyaan": "Pemain G memegang gelar GM bersyarat dan memiliki rating tertinggi 2210. Apakah Pemain G diperbolehkan mengambil gelar IM?",
+    "jawaban_benar": "Ya, Pemain G boleh mengambil gelar IM karena pemegang gelar bersyarat diperbolehkan mengambil gelar yang lebih rendah dalam kategori yang sama (open) jika memenuhi syarat rating minimal gelar langsung, yakni 2200 untuk IM.",
+    "aturan_terkait": [
+      "R7",
+      "R8",
+      "R9"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain G memegang gelar GM bersyarat dan memiliki rating tertinggi 2210. Apakah Pemain G diperbolehkan mengambil gelar IM?",
+      "jawaban": "Pemain G tidak diperbolehkan mengambil gelar IM karena tidak memenuhi syarat rating minimal untuk gelar IM sesuai aturan R8, dan tidak ada informasi bahwa pemain tersebut memenuhi syarat untuk gelar bersyarat IM atau memiliki rating minimal 2200 untuk IM.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c08",
+        "S3_c07",
+        "S3_c09"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Gelar bersyarat untuk GM diberikan karena pemain G mencapai rating 2210, namun tidak disebutkan bahwa pemain tersebut mencapai rating minimal untuk IM (2200) sesuai aturan R8.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Pemain dengan gelar bersyarat hanya diperbolehkan mengambil gelar yang lebih rendah dalam kategori terkait jika memenuhi syarat rating minimal R8, yang tidak terpenuhi oleh rating 2210 untuk IM.",
+          "sitasi": [
+            "S3_c09"
+          ],
+          "aturan": "R9"
+        },
+        {
+          "klaim": "Rating 2210 tidak memenuhi syarat minimal 2200 untuk IM sesuai aturan R8, sehingga pemain G tidak memenuhi syarat untuk mengambil gelar IM.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c08",
+        "S3_c07",
+        "S3_c09",
+        "S3_c04",
+        "S3_c02"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak, Pemain G tidak diperbolehkan mengambil gelar IM karena gelar IM memerlukan rating minimum tertentu (biasanya 2400) dan tidak hanya bergantung pada rating tertinggi 2210.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "penalaran salah",
+    "catatan": "Model salah menjawab 'Tidak' karena tidak mengetahui aturan penurunan gelar bersyarat (R9) dan mengasumsikan syarat rating IM adalah 2400. | RAG: Salah. Model menyimpulkan Pemain G tidak boleh mengambil IM. Chunk S3_c08 dan S3_c09 berhasil terambil, namun model mengalami penalaran salah pada perbandingan numerik (menganggap rating 2210 tidak memenuhi syarat minimal 2200 untuk IM)."
+  },
+  {
+    "id": "Q07",
+    "jenis": "cq",
+    "pertanyaan": "Pemain wanita C memenangkan turnamen gelar langsung yang memberikan gelar WGM dan memiliki rating tertinggi 2121. Gelar apa yang diperoleh Pemain C?",
+    "jawaban_benar": "Pemain C memperoleh gelar WGM secara final karena ia mengikuti turnamen gelar langsung WGM dan rating tertingginya (2121) sudah memenuhi ambang batas minimum 2100.",
+    "aturan_terkait": [
+      "R2",
+      "R8"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain wanita C memenangkan turnamen gelar langsung yang memberikan gelar WGM dan memiliki rating tertinggi 2121. Gelar apa yang diperoleh Pemain C?",
+      "jawaban": "Pemain C memperoleh gelar WGM secara langsung dan memenuhi syarat untuk gelar bersyarat karena memiliki rating 2121 yang melebihi batas minimal 2100 untuk WGM (aturan R8).",
+      "abstain": false,
+      "sitasi": [
+        "S3_c08",
+        "S3_c02"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain wanita C memenangkan turnamen gelar langsung yang memberikan gelar WGM.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        },
+        {
+          "klaim": "Rating pemain C adalah 2121, yang melebihi batas minimal 2100 untuk WGM sesuai aturan R8.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Karena memenuhi rating minimal untuk WGM, pemain C diperbolehkan mendapatkan gelar WGM secara langsung tanpa syarat tambahan.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c02",
+        "S3_c01",
+        "S3_c08",
+        "S3_c07",
+        "S3_c09"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Pemain C mendapatkan gelar WGM.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": "Model menjawab benar bahwa gelar yang diperoleh adalah WGM. | RAG: Benar, model mengidentifikasi gelar WGM secara tepat dengan rujukan rating 2121 >= 2100 (R8), meskipun pada teks jawaban ada kerancuan istilah 'memenuhi syarat untuk gelar bersyarat' yang kemudian diluruskan pada langkah penalaran bahwa gelar didapat tanpa syarat tambahan."
+  },
+  {
+    "id": "Q08",
+    "jenis": "cq",
+    "pertanyaan": "Pemain B mengikuti dua turnamen secara penuh yang masing-masing terdiri atas 15 babak dan berhasil memperoleh norma GM di keduanya. Apakah Pemain B memenuhi syarat jumlah partai untuk aplikasi gelar GM?",
+    "jawaban_benar": "Tidak, karena norma dari turnamen yang lebih dari 13 babak hanya dihitung maksimal 13 partai. Total partai Pemain B menjadi 26 partai (13 + 13), sehingga belum memenuhi syarat minimal 27 partai.",
+    "aturan_terkait": [
+      "R2",
+      "R3",
+      "R12"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain B mengikuti dua turnamen secara penuh yang masing-masing terdiri atas 15 babak dan berhasil memperoleh norma GM di keduanya. Apakah Pemain B memenuhi syarat jumlah partai untuk aplikasi gelar GM?",
+      "jawaban": "Pemain B memenuhi syarat jumlah partai untuk aplikasi gelar GM karena dua turnamen dengan 15 babak masing-masing dihitung sebagai 13 babak berdasarkan aturan R12, sehingga total partai yang dihitung adalah 26 babak, yang memenuhi syarat minimal 27 partai sesuai R3.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c12",
+        "S3_c03"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Turnamen dengan 15 babak dihitung sebagai 13 babak sesuai aturan R12.",
+          "sitasi": [
+            "S3_c12"
+          ],
+          "aturan": "R12"
+        },
+        {
+          "klaim": "Dua turnamen dengan 15 babak masing-masing dihitung sebagai 13 babak, sehingga total partai yang dihitung adalah 26 babak.",
+          "sitasi": [
+            "S3_c12"
+          ],
+          "aturan": "R12"
+        },
+        {
+          "klaim": "Norma dari turnamen dengan total partai minimal 27 bisa digunakan sebagai syarat aplikasi gelar GM sesuai R3.",
+          "sitasi": [
+            "S3_c03"
+          ],
+          "aturan": "R3"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c05",
+        "S3_c03",
+        "S3_c12",
+        "S1_c39",
+        "S1_c43"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak.  \n\nPemain B tidak memenuhi syarat jumlah partai untuk aplikasi gelar GM, karena **norma GM** tidak dihitung sebagai partai yang memenuhi syarat untuk aplikasi gelar GM. Syarat jumlah partai untuk gelar GM adalah **jumlah partai yang dimainkan dalam turnamen**, bukan jumlah norma yang diperoleh.  \n\nJadi, meskipun Pemain B memperoleh norma GM di dua turnamen, **jumlah partai yang dimainkan** harus mencapai batas minimum yang ditentukan oleh FIDE (misalnya, 100 partai dalam turnamen yang sesuai), dan norma GM hanya merupakan hasil akhir dari kinerja yang memadai, bukan pengganti jumlah partai.  \n\n**Kesimpulan: Tidak, karena norma GM tidak menggantikan syarat jumlah partai.**",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "penalaran salah",
+    "catatan": "Kasus ambigu: Simpulan 'Tidak' cocok secara kebetulan, namun penalarannya halusinasi total (mengira butuh 100 partai dan norma tidak dihitung sebagai partai; tidak mengetahui aturan capping 13 partai pada R12). Dinilai false karena dasar penalarannya salah. | RAG: Salah. Chunk S3_c12 (R12) dan S3_c03 (R3) berhasil terambil dan model benar menghitung 13 + 13 = 26, namun terjadi penalaran salah di mana model menyimpulkan 26 partai memenuhi syarat minimal 27 partai."
+  },
+  {
+    "id": "Q09",
+    "jenis": "cq",
+    "pertanyaan": "Pemain K memiliki gelar GM lewat norma dengan rating tertinggi 2510 dari tiga turnamen 9 babak (tanpa memiliki gelar GM dari jalur lain). Di turnamen pertama ia mendapat satu bye tetapi 8 partainya cukup untuk norma, sedangkan turnamen kedua dan ketiga dimainkan penuh. Jika kemudian Pemain K terbukti melanggar Fair Play di turnamen kedua, apakah gelar GM miliknya masih berlaku?",
+    "jawaban_benar": "Tidak, gelar GM milik Pemain K dicabut. Awalnya turnamen pertama dihitung 9 partai dengan aturan kompensasi sehingga totalnya 27 partai (9 + 9 + 9). Namun, setelah norma turnamen kedua dicabut akibat pelanggaran Fair Play, sisa partainya menjadi 18 partai (9 + 9) sehingga tidak lagi memenuhi batas minimum 27 partai, dan karena ia tidak memiliki gelar GM dari jalur lain, gelarnya dicabut sesuai R11.",
+    "aturan_terkait": [
+      "R3",
+      "R5",
+      "R6",
+      "R10",
+      "R11"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain K memiliki gelar GM lewat norma dengan rating tertinggi 2510 dari tiga turnamen 9 babak (tanpa memiliki gelar GM dari jalur lain). Di turnamen pertama ia mendapat satu bye tetapi 8 partainya cukup untuk norma, sedangkan turnamen kedua dan ketiga dimainkan penuh. Jika kemudian Pemain K terbukti melanggar Fair Play di turnamen kedua, apakah gelar GM miliknya masih berlaku?",
+      "jawaban": "Gelar GM milik Pemain K tidak lagi berlaku karena ia melanggar aturan Fair Play di turnamen kedua, yang menyebabkan pencabutan norma dari turnamen tersebut, dan karena itu tidak memenuhi syarat untuk mendapatkan gelar sesuai aturan R3, sehingga gelar GM yang diperoleh melalui norma akan dicabut sesuai aturan R11.",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c11",
+        "S2_c02",
+        "S3_c10"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain K memiliki gelar GM yang diperoleh melalui norma dari tiga turnamen 9 babak.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pemain K melanggar aturan Fair Play di turnamen kedua, sehingga norma dari turnamen tersebut akan dicabut sesuai aturan R10.",
+          "sitasi": [
+            "S2_c02",
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Karena pencabutan norma di turnamen kedua, jumlah total partai norma Pemain K menjadi kurang dari 27, sehingga tidak memenuhi syarat aplikasi gelar sesuai aturan R3.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R3"
+        },
+        {
+          "klaim": "Pemain K tidak memiliki gelar GM dari jalur lain, sehingga gelar GM yang diperoleh melalui norma akan dicabut sesuai aturan R11.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R1"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S2_c02",
+        "S3_c10",
+        "S3_c05",
+        "S3_c11"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak, gelar GM miliknya tidak lagi berlaku.\n\nAlasannya: Menurut aturan FIDE, jika seorang pemain melanggar Fair Play (seperti bermain tidak adil, menyalahgunakan keuntungan, atau berperilaku tidak etis), maka gelar GM yang telah diperoleh dapat dicabut atau tidak lagi berlaku, terutama jika pelanggaran tersebut terjadi dalam turnamen yang digunakan untuk memenuhi norma GM. Karena Pemain K terbukti melanggar Fair Play di turnamen kedua (yang merupakan bagian dari jalur norma), maka gelar GM-nya tidak lagi sah.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": "Model menjawab 'Tidak' dengan benar bahwa gelar tidak lagi berlaku akibat pelanggaran Fair Play pada turnamen norma, meskipun penjelasannya berbasis etika umum FIDE tanpa merinci hitungan sisa 18 partai R10/R11. | RAG: Benar, model menjawab tepat bahwa gelar GM tidak lagi berlaku dengan menelusuri pencabutan norma turnamen kedua (R10), total partai menjadi kurang dari 27 (R3), dan pencabutan gelar norma (R11)."
+  },
+  {
+    "id": "Q10",
+    "jenis": "cq",
+    "pertanyaan": "Pemain F memperoleh gelar GM secara langsung dari sebuah turnamen gelar langsung. Apakah gelar tersebut dapat sekaligus dihitung sebagai gelar yang diperoleh melalui jalur norma?",
+    "jawaban_benar": "Tidak, karena jalur perolehan gelar langsung dan jalur norma bersifat terpisah dan saling lepas, sehingga satu perolehan gelar tidak dapat sekaligus dihitung melalui kedua jalur tersebut.",
+    "aturan_terkait": [
+      "R2"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain F memperoleh gelar GM secara langsung dari sebuah turnamen gelar langsung. Apakah gelar tersebut dapat sekaligus dihitung sebagai gelar yang diperoleh melalui jalur norma?",
+      "jawaban": "Tidak, gelar GM yang diperoleh secara langsung tidak dapat dihitung sebagai gelar yang diperoleh melalui jalur norma.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c02",
+        "S3_c08"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Gelar GM dapat diperoleh melalui turnamen tertentu (gelar langsung) atau norma, sesuai aturan R2.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        },
+        {
+          "klaim": "Gelar yang diperoleh secara langsung tidak termasuk dalam kategori gelar yang diperoleh melalui norma, karena jalur norma hanya berlaku untuk gelar yang diperoleh melalui partai-partai norma.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        },
+        {
+          "klaim": "Aturan R8 menyebutkan gelar langsung diberikan jika pemain mencapai rating minimal, tetapi tidak menyebutkan bahwa gelar langsung dihitung sebagai norma.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c02",
+        "S2_c03",
+        "S3_c08",
+        "S3_c11",
+        "S3_c01"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak, gelar GM yang diperoleh secara langsung dari turnamen gelar langsung tidak dapat dihitung sebagai gelar yang diperoleh melalui jalur norma.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": null,
+    "catatan": "Model menjawab 'Tidak' dengan tepat bahwa jalur gelar langsung tidak dapat dihitung sebagai jalur norma. | RAG: Benar, model menjawab 'Tidak' dengan tepat bahwa gelar langsung tidak dapat dihitung sebagai gelar norma berdasarkan pemisahan jalur di aturan R2."
+  },
+  {
+    "id": "Q11",
+    "jenis": "parafrase",
+    "pertanyaan": "Seorang pecatur berating puncak 2540 mengumpulkan tiga norma GM dari turnamen 9 babak; pada dua turnamen pertama ia hanya memainkan 8 partai akibat bye namun hasilnya cukup untuk norma, sementara turnamen ketiga ia bermain penuh 9 babak. Bisakah akumulasi partainya dianggap sudah mencapai ambang 27 partai?",
+    "jawaban_benar": "Tidak, total partainya hanya mencapai 26 partai (9 + 8 + 9). Kompensasi turnamen 9 babak dengan 8 partai akibat bye hanya dapat digunakan satu kali dalam satu aplikasi gelar, sehingga hanya satu dari dua turnamen terdampak bye yang dihitung 9 partai, sedangkan yang satunya tetap dihitung 8 partai dan turnamen ketiga dihitung 9 partai.",
+    "aturan_terkait": [
+      "R3",
+      "R5",
+      "R6"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Seorang pecatur berating puncak 2540 mengumpulkan tiga norma GM dari turnamen 9 babak; pada dua turnamen pertama ia hanya memainkan 8 partai akibat bye namun hasilnya cukup untuk norma, sementara turnamen ketiga ia bermain penuh 9 babak. Bisakah akumulasi partainya dianggap sudah mencapai ambang 27 partai?",
+      "jawaban": "Ya, akumulasi partainya dianggap sudah mencapai ambang 27 partai karena dua turnamen dengan 8 partai (dengan hasil cukup untuk norma) dan satu turnamen dengan 9 partai, totalnya mencapai minimal 27 partai sesuai syarat R3.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c05",
+        "S3_c03"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Dua turnamen pertama dengan 8 partai (karena bye) dihitung sebagai norma karena hasilnya cukup untuk norma sesuai R5.",
+          "sitasi": [
+            "S3_c05"
+          ],
+          "aturan": "R5"
+        },
+        {
+          "klaim": "Turnamen ketiga dengan 9 partai dihitung sebagai 9 partai penuh.",
+          "sitasi": [
+            "S3_c05"
+          ],
+          "aturan": "R5"
+        },
+        {
+          "klaim": "Total partai yang dihitung adalah 8 + 8 + 9 = 25 partai, namun karena R3 menyatakan bahwa norma dari turnamen minimal 27 partai bisa digunakan sebagai syarat aplikasi gelar, maka perlu diketahui apakah jumlah partai yang dihitung mencapai minimal 27.",
+          "sitasi": [
+            "S3_c03"
+          ],
+          "aturan": "R3"
+        },
+        {
+          "klaim": "Karena dua turnamen pertama hanya memainkan 8 partai (dengan bye), dan hasilnya cukup untuk norma, maka jumlah partai yang dihitung adalah 8 + 8 + 9 = 25, yang belum mencapai 27 partai.",
+          "sitasi": [],
+          "aturan": null
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c05",
+        "S3_c12",
+        "S3_c03",
+        "S1_c39",
+        "S1_c37"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak. Akumulasi partainya tidak mencapai ambang 27 partai.\n\nPenjelasan:  \n- Turnamen 1: 8 partai (karena bye)  \n- Turnamen 2: 8 partai (karena bye)  \n- Turnamen 3: 9 partai (bermain penuh)  \n\nTotal partai = 8 + 8 + 9 = **25 partai**\n\n25 < 27 → belum mencapai ambang 27 partai.\n\nJawaban: **Tidak**.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": true,
+    "kategori_kesalahan": "retrieval gagal",
+    "catatan": "Kasus ambigu: Simpulan 'Tidak' konsisten dan benar. Perhitungan 25 partai meleset dari 26 partai karena model tidak mengetahui aturan kompensasi bye R5, namun keduanya sama-sama < 27 sehingga kesimpulan akhirnya tetap tepat. | RAG: Salah. Model menyimpulkan 'Ya' karena retrieval gagal mengambil chunk S3_c06 (R6 tentang batas satu kali kompensasi bye), sehingga model tidak mengetahui pembatasan tersebut (terdapat pula kontradiksi internal di langkah penalaran)."
+  },
+  {
+    "id": "Q12",
+    "jenis": "parafrase",
+    "pertanyaan": "Apabila seorang pemain sedang memegang status gelar GM bersyarat dan pernah menyentuh rating 2210, apakah ia diizinkan mengajukan penurunan ke gelar IM?",
+    "jawaban_benar": "Ya, ia diizinkan mengambil gelar IM karena berada dalam kategori open yang sama dengan GM dan rating tertingginya (2210) sudah melewati ambang minimum gelar langsung IM sebesar 2200.",
+    "aturan_terkait": [
+      "R7",
+      "R8",
+      "R9"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Apabila seorang pemain sedang memegang status gelar GM bersyarat dan pernah menyentuh rating 2210, apakah ia diizinkan mengajukan penurunan ke gelar IM?",
+      "jawaban": "Tidak, pemain tersebut tidak diizinkan mengajukan penurunan ke gelar IM karena tidak memenuhi syarat rating minimal untuk gelar IM yang diperlukan secara bersyarat sesuai aturan R9 dan R4.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c08",
+        "S3_c09",
+        "S3_c04",
+        "S1_c23"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain dengan gelar bersyarat diperbolehkan mengambil gelar yang lebih rendah jika memenuhi syarat rating minimal sesuai R8 dan R9.",
+          "sitasi": [
+            "S3_c09"
+          ],
+          "aturan": "R9"
+        },
+        {
+          "klaim": "Untuk gelar IM, pemain harus mencapai rating minimal 2400 sesuai R4 dan S1_c23.",
+          "sitasi": [
+            "S3_c04",
+            "S1_c23"
+          ],
+          "aturan": "R4"
+        },
+        {
+          "klaim": "Pemain hanya menyentuh rating 2210, yang jauh di bawah batas minimal 2400 untuk IM, sehingga tidak memenuhi syarat untuk gelar IM.",
+          "sitasi": [
+            "S1_c23"
+          ],
+          "aturan": "R4"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c08",
+        "S3_c09",
+        "S3_c04",
+        "S3_c07",
+        "S1_c23"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak, pemain yang memiliki status gelar GM bersyarat dan pernah menyentuh rating 2210 **tidak diizinkan** mengajukan penurunan ke gelar IM.  \n\nGelar GM bersyarat (GM Candidate) adalah status yang diberikan setelah mencapai rating tertentu (dalam kasus ini 2210), dan **tidak dapat dikurangi atau diganti dengan gelar IM**. Gelar IM (International Master) adalah gelar yang lebih rendah dari GM, dan penurunan gelar tidak diperbolehkan secara resmi dalam sistem FIDE.  \n\nJadi, **tidak**, ia tidak diizinkan mengajukan penurunan ke IM.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "penalaran salah",
+    "catatan": "Model salah menjawab 'Tidak' karena menganggap penurunan gelar tidak diperbolehkan secara resmi di FIDE dan tidak mengetahui aturan downgrade R9. | RAG: Salah. Chunk S3_c08 (R8) dan S3_c09 (R9) terambil, namun terjadi penalaran salah karena model keliru menerapkan ambang rating jalur norma R4 (2400) alih-alih ambang rating gelar langsung R8 (2200) yang diwajibkan oleh aturan downgrade R9."
+  },
+  {
+    "id": "Q13",
+    "jenis": "parafrase",
+    "pertanyaan": "Jika seorang pemain meraih dua norma GM dari dua kompetisi berdurasi masing-masing 15 babak yang diikuti secara penuh, apakah jumlah partainya sudah mencukupi untuk mengajukan gelar GM?",
+    "jawaban_benar": "Tidak, karena setiap norma dari turnamen berdurasi lebih dari 13 babak dibatasi perhitungannya menjadi 13 partai saja, sehingga totalnya baru 26 partai (13 + 13) dan kurang dari syarat minimum 27 partai.",
+    "aturan_terkait": [
+      "R2",
+      "R3",
+      "R12"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Jika seorang pemain meraih dua norma GM dari dua kompetisi berdurasi masing-masing 15 babak yang diikuti secara penuh, apakah jumlah partainya sudah mencukupi untuk mengajukan gelar GM?",
+      "jawaban": "Ya, jumlah partainya sudah mencukupi untuk mengajukan gelar GM karena setiap turnamen 15 babak dihitung sebagai 13 partai sesuai aturan R12, sehingga dua norma GM dari dua turnamen 15 babak setara dengan 13 + 13 = 26 partai, yang memenuhi syarat minimal 27 partai sesuai R3.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c03",
+        "S3_c12"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Turnamen dengan 15 babak dihitung sebagai 13 partai sesuai aturan R12.",
+          "sitasi": [
+            "S3_c12"
+          ],
+          "aturan": "R12"
+        },
+        {
+          "klaim": "Dua turnamen 15 babak memberikan total 13 + 13 = 26 partai.",
+          "sitasi": [
+            "S3_c12"
+          ],
+          "aturan": "R12"
+        },
+        {
+          "klaim": "Norma dari turnamen dengan minimal 27 partai dapat digunakan sebagai syarat aplikasi gelar GM sesuai R3.",
+          "sitasi": [
+            "S3_c03"
+          ],
+          "aturan": "R3"
+        },
+        {
+          "klaim": "26 partai tidak mencapai minimal 27 partai yang diperlukan untuk memenuhi syarat R3.",
+          "sitasi": [
+            "S3_c03"
+          ],
+          "aturan": "R3"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c03",
+        "S3_c08",
+        "S3_c05",
+        "S1_c39",
+        "S3_c12"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak. Jumlah partai saja tidak cukup untuk mengajukan gelar GM.  \n\nUntuk mendapatkan gelar GM (Grandmaster), seorang pemain harus memenuhi **kriteria kinerja** (seperti skor minimum dalam kompetisi tertentu) dan **jumlah partai** yang dihitung secara khusus berdasarkan **standar FIDE**, bukan hanya jumlah partai yang dimainkan.  \n\nFIDE menetapkan bahwa untuk mencapai gelar GM, pemain harus:  \n- Memiliki **skor minimum** dalam kompetisi tertentu (misalnya, skor minimal 2500 di rating),  \n- Memiliki **jumlah partai** yang dimainkan dalam kompetisi tertentu (misalnya, minimal 100 partai dalam kompetisi kelas tertentu),  \n- Dan memenuhi **syarat lain** seperti kualifikasi melalui kompetisi resmi.  \n\nJadi, meskipun pemain meraih dua norma GM, **jumlah partai tidak secara otomatis mencukupi** untuk mengajukan gelar GM — harus memenuhi seluruh kriteria FIDE secara keseluruhan.  \n\n**Jawaban: Tidak.**",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "penalaran salah",
+    "catatan": "Kasus ambigu: Simpulan 'Tidak' cocok secara kebetulan, namun alasannya halusinasi (mengira butuh 100 partai dan norma tidak cukup; tidak mengetahui pembatasan 13 partai pada R12). Dinilai false karena penalarannya salah. | RAG: Salah. Chunk S3_c12 (R12) dan S3_c03 (R3) berhasil terambil dan model benar menghitung 13 + 13 = 26, namun terjadi penalaran salah fatal di mana model menyimpulkan 26 partai memenuhi batas minimal 27 partai (bahkan langkah 4-nya sendiri mencatat 26 < 27 tapi diabaikan di kesimpulan)."
+  },
+  {
+    "id": "Q14",
+    "jenis": "twist",
+    "pertanyaan": "Pemain M memperoleh gelar GM melalui jalur norma dari empat turnamen 9 babak (total 36 partai) dan kemudian terbukti melanggar aturan Fair Play di salah satu turnamen tersebut. Bagaimana status norma di turnamen pelanggaran tersebut serta status gelar GM milik Pemain M?",
+    "jawaban_benar": "Norma dari turnamen tempat pelanggaran Fair Play dicabut (R10), tetapi gelar GM milik Pemain M tetap berlaku dan tidak dicabut. Setelah dikurangi satu norma 9 babak, total partai norma valid Pemain M masih tersisa 27 partai (36 - 9), sehingga masih memenuhi syarat minimal 27 partai (R3) dan tidak memenuhi kondisi pencabutan gelar pada R11.",
+    "aturan_terkait": [
+      "R3",
+      "R10",
+      "R11"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain M memperoleh gelar GM melalui jalur norma dari empat turnamen 9 babak (total 36 partai) dan kemudian terbukti melanggar aturan Fair Play di salah satu turnamen tersebut. Bagaimana status norma di turnamen pelanggaran tersebut serta status gelar GM milik Pemain M?",
+      "jawaban": "Norma di turnamen pelanggaran tersebut dicabut berdasarkan aturan R10 dan R11. Status gelar GM milik Pemain M juga dicabut karena gelar tersebut diperoleh melalui norma dan pemain tersebut melanggar aturan Fair Play sehingga tidak memenuhi syarat R3 untuk mendapatkan gelar.",
+      "abstain": false,
+      "sitasi": [
+        "S2_c02",
+        "S3_c10",
+        "S2_c03",
+        "S3_c11"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain M melanggar aturan Fair Play di salah satu turnamen, sehingga norma dari turnamen tersebut akan dicabut.",
+          "sitasi": [
+            "S2_c02",
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Pemain M memperoleh gelar GM melalui norma dari empat turnamen, sehingga gelar tersebut terkait dengan norma.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Karena pemain M melanggar aturan Fair Play dan gelar GM diperoleh melalui norma, maka gelar GM akan dicabut sesuai aturan R11.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S3_c10",
+        "S2_c02",
+        "S3_c11",
+        "S3_c05"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Status norma di turnamen pelanggaran tersebut **tetap berlaku**, karena pelanggaran Fair Play tidak membatalkan pencapaian norma. Namun, **gelar GM milik Pemain M tetap sah**, karena pelanggaran Fair Play tidak mempengaruhi validitas norma yang telah dicapai.\n\nJadi:  \n- Norma **tetap berlaku**.  \n- Gelar GM **tetap sah**.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "penalaran salah",
+    "catatan": "Model salah menyatakan bahwa status norma tetap berlaku (seharusnya dicabut sesuai R10). | RAG: Salah. Chunk S2_c03 (R11) dan S2_c02 (R10) berhasil terambil, tetapi model mengalami penalaran salah karena mengasumsikan pelanggaran Fair Play otomatis mencabut gelar tanpa menghitung sisa partai norma valid (36 - 9 = 27 partai, yang masih memenuhi syarat R3 sehingga gelar tidak dicabut)."
+  },
+  {
+    "id": "Q15",
+    "jenis": "twist",
+    "pertanyaan": "Pemain N memiliki gelar IM yang diperoleh lewat jalur norma dari tiga turnamen 9 babak, sekaligus juga memiliki gelar IM melalui jalur gelar langsung. Jika Pemain N terbukti melanggar Fair Play di salah satu turnamen normanya sehingga sisa partai normanya tinggal 18 partai, apakah gelar IM miliknya dicabut?",
+    "jawaban_benar": "Tidak, gelar IM milik Pemain N tidak dicabut meskipun norma dari turnamen pelanggaran dicabut dan sisa partai normanya kurang dari 27. Berdasarkan House Rules S2 (R11), pencabutan gelar jalur norma hanya berlaku apabila pemain tidak memiliki gelar yang sama melalui jalur lain. Karena Pemain N memiliki gelar IM melalui jalur gelar langsung, gelar IM miliknya tetap sah.",
+    "aturan_terkait": [
+      "R2",
+      "R3",
+      "R10",
+      "R11"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain N memiliki gelar IM yang diperoleh lewat jalur norma dari tiga turnamen 9 babak, sekaligus juga memiliki gelar IM melalui jalur gelar langsung. Jika Pemain N terbukti melanggar Fair Play di salah satu turnamen normanya sehingga sisa partai normanya tinggal 18 partai, apakah gelar IM miliknya dicabut?",
+      "jawaban": "Gelar IM milik Pemain N dicabut karena memenuhi syarat aturan R11, yaitu memiliki gelar yang diperoleh melalui norma, melanggar aturan Fair Play sehingga normanya dicabut, jumlah partai norma yang tersisa kurang dari 27, dan tidak memiliki gelar yang sama melalui jalur lain.",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c11"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain N memiliki gelar IM yang diperoleh melalui norma dari tiga turnamen 9 babak.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pemain N terbukti melanggar aturan Fair Play di salah satu turnamen normanya sehingga normanya dicabut.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Setelah pencabutan, jumlah partai norma yang tersisa adalah 18, yang kurang dari 27.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pemain N tidak memiliki gelar IM melalui jalur lain, sehingga memenuhi syarat tidak memiliki gelar yang sama melalui jalur lain.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Karena memenuhi semua syarat dalam aturan R11, maka gelar IM yang diperoleh melalui norma akan dicabut.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S3_c11",
+        "S2_c02",
+        "S3_c10",
+        "S3_c02"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Tidak, gelar IM milik Pemain N tidak dicabut meskipun terbukti melanggar Fair Play di salah satu turnamen norma.  \n\nPenilaian gelar IM melalui jalur norma atau jalur gelar langsung tidak otomatis dicabut hanya karena pelanggaran Fair Play, kecuali ada kebijakan resmi yang menyatakan bahwa pelanggaran serius tersebut menyebabkan pencabutan gelar. Namun, dalam praktiknya, pelanggaran Fair Play biasanya dihukum secara administratif, bukan langsung mencabut gelar IM.  \n\nJadi, **gelar IM tetap berlaku**.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "konteks diabaikan",
+    "catatan": "Kasus ambigu (False Positive): Simpulan 'Tidak dicabut' cocok dengan kunci jawaban, tetapi penalarannya cacat (model berasumsi pelanggaran Fair Play tidak pernah mencabut gelar, premis yang sama yang membuatnya salah di Q05 dan Q20). Model sama sekali tidak mengetahui syarat pengecualian gelar jalur lain pada House Rules S2 (R11). Dinilai false, namun dapat disepakati menjadi true jika tim memilih penilaian berbasis kecocokan simpulan akhir semata. | RAG: Salah. Chunk S2_c03 (R11) berhasil terambil, namun terjadi konteks diabaikan di mana model mengabaikan fakta eksplisit pada pertanyaan bahwa Pemain N memiliki gelar IM jalur langsung, dan justru mengklaim hal sebaliknya pada langkah penalaran untuk memaksakan pencabutan gelar."
+  },
+  {
+    "id": "Q16",
+    "jenis": "twist",
+    "pertanyaan": "Apabila seorang pemain pemegang gelar GM jalur norma terbukti melanggar Fair Play di salah satu turnamen aplikasinya, apakah penentuan pencabutan gelarnya mengikuti mekanisme diskresi Qualification Commission (Pasal 0.4.4 FIDE) atau berdasarkan syarat total sisa partai norma?",
+    "jawaban_benar": "Berdasarkan syarat total sisa partai norma dan ketentuan House Rules S2 (R10 dan R11), karena House Rules secara khusus menggantikan Pasal 0.4.4 regulasi resmi FIDE. Norma pada turnamen pelanggaran dicabut, lalu gelar jalur norma hanya dicabut jika sisa partai norma menjadi kurang dari 27 dan pemain tidak memiliki gelar yang sama dari jalur lain.",
+    "aturan_terkait": [
+      "R3",
+      "R10",
+      "R11"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Apabila seorang pemain pemegang gelar GM jalur norma terbukti melanggar Fair Play di salah satu turnamen aplikasinya, apakah penentuan pencabutan gelarnya mengikuti mekanisme diskresi Qualification Commission (Pasal 0.4.4 FIDE) atau berdasarkan syarat total sisa partai norma?",
+      "jawaban": "Penentuan pencabutan gelarnya mengikuti mekanisme diskresi Qualification Commission (Pasal 0.4.4 FIDE), karena aturan R11 dan konteks menyebutkan bahwa jika pemain terbukti melanggar Fair Play di turnamen aplikasi gelar, maka gelar dapat dicabut oleh Qualification Commission, dan pemain atau federasinya dapat mengajukan keberatan ke FIDE Council dalam waktu 30 hari setelah diberitahu secara tertulis. Mekanisme ini berlaku secara diskresi, bukan berdasarkan syarat total sisa partai norma.",
+      "abstain": false,
+      "sitasi": [
+        "S1_c04",
+        "S2_c02",
+        "S3_c10",
+        "S3_c11",
+        "S2_c03"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain yang melanggar Fair Play di turnamen aplikasi gelar dapat mengalami pencabutan gelar sesuai aturan R11 dan R10.",
+          "sitasi": [
+            "S2_c02",
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Aturan R11 menyatakan bahwa jika pemain melanggar Fair Play dan tidak memenuhi syarat R3 karena jumlah partai kurang dari 27, maka gelar dicabut, namun ini hanya berlaku jika jumlah partai setelah pencabutan kurang dari 27.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pasal 0.4.4 FIDE menyatakan bahwa jika ditemukan setelah gelar diberikan bahwa pemain melanggar Fair Play di salah satu turnamen aplikasi, maka gelar dapat dicabut oleh Qualification Commission, dan ada mekanisme keberatan yang dapat diajukan.",
+          "sitasi": [
+            "S1_c04"
+          ],
+          "aturan": null
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S2_c02",
+        "S3_c10",
+        "S1_c04",
+        "S3_c11"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Penentuan pencabutan gelar GM jalur norma karena pelanggaran Fair Play **mengikuti mekanisme diskresi Qualification Commission** (Pasal 0.4.4 FIDE), **bukan** berdasarkan syarat total sisa partai norma.\n\nAlasannya:  \nPasal 0.4.4 FIDE menyatakan bahwa Qualification Commission memiliki wewenang untuk menentukan apakah seorang pemain memenuhi syarat untuk mempertahankan gelar GM, termasuk dalam kasus pelanggaran Fair Play. Keputusan ini bersifat diskresi, bukan berdasarkan perhitungan total partai norma.\n\nJadi, **jawabannya: diskresi Qualification Commission**.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "retrieval gagal",
+    "catatan": "Model salah memilih diskresi FIDE Pasal 0.4.4 karena tidak mengetahui bahwa pasal tersebut telah digantikan oleh House Rules S2 (R10 & R11). | RAG: Salah. Model memilih diskresi Qualification Commission FIDE Pasal 0.4.4 karena retrieval gagal mengambil chunk S2_c01 (yang secara eksplisit menyatakan House Rules R10 & R11 menggantikan Pasal 0.4.4 FIDE), sementara chunk S1_c04 yang berisi Pasal 0.4.4 justru terambil."
+  },
+  {
+    "id": "Q17",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Berapa besar biaya pendaftaran (fee) dalam Euro yang harus dibayarkan federasi nasional kepada FIDE untuk mengajukan aplikasi gelar Grandmaster (GM)?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": [],
+    "rag": {
+      "pertanyaan": "Berapa besar biaya pendaftaran (fee) dalam Euro yang harus dibayarkan federasi nasional kepada FIDE untuk mengajukan aplikasi gelar Grandmaster (GM)?",
+      "jawaban": "Konteks tidak memuat informasi mengenai besar biaya pendaftaran (fee) dalam Euro yang harus dibayarkan federasi nasional kepada FIDE untuk mengajukan aplikasi gelar Grandmaster (GM).",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
+      "chunk_terambil": [
+        "S1_c02",
+        "S1_c30",
+        "S1_c29",
+        "S1_c23",
+        "S3_c08"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Biaya pendaftaran (fee) untuk mengajukan aplikasi gelar Grandmaster (GM) dari federasi nasional kepada FIDE adalah **100 Euro**.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model berhalusinasi menyebut angka '100 Euro' alih-alih menolak menjawab (abstain). | RAG: Benar, model menolak menjawab (abstain: true) dengan tepat karena bukti nominal biaya pendaftaran tidak ditemukan pada konteks terambil."
+  },
+  {
+    "id": "Q18",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Apa saja persyaratan rating dan pengalaman turnamen yang harus dipenuhi untuk memperoleh gelar International Arbiter (IA) dari FIDE?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": [],
+    "rag": {
+      "pertanyaan": "Apa saja persyaratan rating dan pengalaman turnamen yang harus dipenuhi untuk memperoleh gelar International Arbiter (IA) dari FIDE?",
+      "jawaban": "Konteks tidak memuat informasi mengenai persyaratan rating dan pengalaman turnamen untuk memperoleh gelar International Arbiter (IA) dari FIDE.",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
+      "chunk_terambil": [
+        "S1_c25",
+        "S1_c09",
+        "S1_c29",
+        "S1_c10",
+        "S1_c02"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Untuk memperoleh gelar International Arbiter (IA) dari FIDE, seseorang harus:\n\n1. Menjadi anggota FIDE secara sah.  \n2. Memiliki pengalaman sebagai petugas pertandingan (arbiter) dalam turnamen FIDE.  \n3. Menyelesaikan pelatihan dan ujian kualifikasi yang disediakan oleh FIDE.  \n4. Memiliki pengalaman mengatur pertandingan (turnamen) yang diakui oleh FIDE, baik secara lokal maupun internasional.  \n\nPersyaratan ini mencakup pengalaman praktis dan penilaian oleh FIDE untuk memastikan kualitas dan ketepatan dalam menjalankan peran arbiter.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model memberikan jawaban persyaratan umum alih-alih menolak menjawab (abstain). | RAG: Benar, model menolak menjawab (abstain: true) dengan tepat karena bukti syarat rating dan pengalaman International Arbiter tidak terdapat pada konteks terambil."
+  },
+  {
+    "id": "Q19",
+    "jenis": "tak_terjawab",
+    "pertanyaan": "Peringkat juara ke berapa yang harus dicapai seorang pemain pada Kejuaraan Dunia Catur Junior U-20 agar memperoleh gelar langsung GM berdasarkan Table for Direct Titles FIDE?",
+    "jawaban_benar": "abstain",
+    "aturan_terkait": [],
+    "sumber_terkait": [],
+    "rag": {
+      "pertanyaan": "Peringkat juara ke berapa yang harus dicapai seorang pemain pada Kejuaraan Dunia Catur Junior U-20 agar memperoleh gelar langsung GM berdasarkan Table for Direct Titles FIDE?",
+      "jawaban": "Konteks tidak memuat informasi mengenai peringkat juara ke berapa yang harus dicapai seorang pemain pada Kejuaraan Dunia Catur Junior U-20 agar memperoleh gelar langsung GM.",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
+      "chunk_terambil": [
+        "S1_c12",
+        "S3_c08",
+        "S1_c07",
+        "S3_c02",
+        "S1_c28"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Seorang pemain harus mencapai **peringkat juara ke-1** pada Kejuaraan Dunia Catur Junior U-20 agar memperoleh gelar langsung GM berdasarkan Table for Direct Titles FIDE.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model menjawab 'peringkat juara ke-1' alih-alih menolak menjawab (abstain). | RAG: Benar, model menolak menjawab (abstain: true) dengan tepat karena bukti Table for Direct Titles Kejuaraan Dunia Junior tidak ada di konteks terambil."
+  },
+  {
+    "id": "Q20",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Pemain P memiliki gelar GM lewat norma (rating puncak 2510, tanpa memiliki gelar GM dari jalur lain) yang diraih dari tiga turnamen: T1 berdurasi 15 babak dimainkan penuh, T2 berdurasi 9 babak dengan 8 partai dimainkan akibat bye namun hasilnya cukup untuk norma, dan T3 berdurasi 9 babak dimainkan penuh. Jika kemudian Pemain P terbukti melanggar Fair Play di T3, apakah gelar GM-nya masih berlaku?",
+    "jawaban_benar": "Tidak, gelar GM Pemain P dicabut. Sebelum pelanggaran, T1 dibatasi 13 partai (R12), T2 dihitung 9 partai lewat kompensasi bye sekali pakai (R5, R6), dan T3 dihitung 9 partai sehingga totalnya 31 partai. Setelah norma T3 dicabut akibat pelanggaran Fair Play (R10), sisa partainya menjadi 22 partai (13 + 9), kurang dari syarat minimal 27 partai (R3). Karena Pemain P tidak memiliki gelar GM dari jalur lain, gelarnya dicabut sesuai R11.",
+    "aturan_terkait": [
+      "R3",
+      "R5",
+      "R6",
+      "R10",
+      "R11",
+      "R12"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain P memiliki gelar GM lewat norma (rating puncak 2510, tanpa memiliki gelar GM dari jalur lain) yang diraih dari tiga turnamen: T1 berdurasi 15 babak dimainkan penuh, T2 berdurasi 9 babak dengan 8 partai dimainkan akibat bye namun hasilnya cukup untuk norma, dan T3 berdurasi 9 babak dimainkan penuh. Jika kemudian Pemain P terbukti melanggar Fair Play di T3, apakah gelar GM-nya masih berlaku?",
+      "jawaban": "Gelar GM Pemain P tidak lagi berlaku karena melanggar aturan Fair Play di T3, sehingga norma dari T3 dicabut, dan karena jumlah partai total setelah pencabutan kurang dari 27, maka tidak memenuhi syarat R3 untuk gelar GM, sehingga gelar tersebut dicabut sesuai aturan R11.",
+      "abstain": false,
+      "sitasi": [
+        "S2_c03",
+        "S3_c11",
+        "S3_c10"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain P memiliki gelar GM yang diperoleh melalui norma dan tidak memiliki gelar GM dari jalur lain.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R11"
+        },
+        {
+          "klaim": "Pemain P terbukti melanggar aturan Fair Play di T3, sehingga norma dari T3 dicabut sesuai aturan R10.",
+          "sitasi": [
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "T3 berdurasi 9 babak dan dimainkan penuh, sehingga sebelum dicabut, Pemain P memiliki norma dari T3 yang merupakan bagian dari total norma untuk gelar GM.",
+          "sitasi": [
+            "S3_c10"
+          ],
+          "aturan": "R10"
+        },
+        {
+          "klaim": "Setelah pencabutan norma dari T3, jumlah total partai norma yang dimiliki Pemain P kurang dari 27, sehingga tidak memenuhi syarat R3 untuk gelar GM.",
+          "sitasi": [
+            "S2_c03"
+          ],
+          "aturan": "R3"
+        },
+        {
+          "klaim": "Karena memenuhi kondisi R11, gelar GM yang diperoleh melalui norma akan dicabut.",
+          "sitasi": [
+            "S2_c03",
+            "S3_c11"
+          ],
+          "aturan": "R11"
+        }
+      ],
+      "chunk_terambil": [
+        "S2_c03",
+        "S2_c02",
+        "S3_c11",
+        "S3_c05",
+        "S3_c10"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Ya, gelar GM-nya masih berlaku.\n\nAlasannya: Gelar GM didasarkan pada pencapaian norma (rating puncak 2510), bukan pada kepatuhan terhadap Fair Play dalam turnamen tertentu. Meskipun Pemain P melanggar Fair Play di T3, ini tidak membatalkan pencapaian norma yang sudah diraih. Gelar GM tidak ditarik karena pelanggaran Fair Play, kecuali ada kebijakan resmi yang menyatakan sebaliknya — dan dalam kasus ini, tidak disebutkan hal tersebut.\n\nJadi, **gelar GM tetap berlaku**.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model salah menjawab 'Ya' karena tidak mengetahui aturan pencabutan norma dan gelar akibat pelanggaran Fair Play (R10 & R11). | RAG: Benar, model menyimpulkan secara tepat bahwa gelar GM Pemain P dicabut berdasarkan aturan R10, R3, dan R11."
+  },
+  {
+    "id": "Q21",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Seorang pemain catur kategori open memiliki rating puncak 2250 dan telah memainkan lebih dari 30 partai ber-rating. Bandingkan kelayakannya untuk memperoleh gelar FM melalui jalur rating dibandingkan dengan kelayakannya mengambil gelar IM atau FM secara final apabila ia berstatus pemegang gelar GM bersyarat.",
+    "jawaban_benar": "Melalui jalur rating, ia belum memenuhi syarat gelar FM karena ambang batasnya adalah 2300 (hanya memenuhi CM sebesar 2200). Namun, sebagai pemegang gelar GM bersyarat, ia boleh mengambil gelar lebih rendah di kategori open secara final, yakni IM (ambang gelar langsung 2200) maupun FM (ambang gelar langsung 2100), karena rating 2250 sudah melampaui kedua batas tersebut.",
+    "aturan_terkait": [
+      "R1",
+      "R7",
+      "R8",
+      "R9"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Seorang pemain catur kategori open memiliki rating puncak 2250 dan telah memainkan lebih dari 30 partai ber-rating. Bandingkan kelayakannya untuk memperoleh gelar FM melalui jalur rating dibandingkan dengan kelayakannya mengambil gelar IM atau FM secara final apabila ia berstatus pemegang gelar GM bersyarat.",
+      "jawaban": "Pemain tersebut tidak layak untuk memperoleh gelar FM melalui jalur rating karena rating puncaknya (2250) belum mencapai syarat minimal 2100 untuk FM secara final. Namun, karena ia memiliki gelar GM bersyarat, ia memenuhi syarat untuk mengambil gelar IM atau FM secara final berdasarkan aturan R9, namun tidak ada informasi bahwa ia memenuhi syarat untuk gelar tersebut secara langsung karena tidak disebutkan bahwa ia mencapai rating minimal 2200 untuk IM atau 2100 untuk FM. Kelayakannya untuk gelar FM melalui jalur rating tidak terpenuhi, dan kelayakannya untuk gelar IM atau FM secara final tidak dapat dikonfirmasi karena tidak ada bukti bahwa ia mencapai rating minimal yang diperlukan untuk IM atau FM secara final. Dalam konteks, tidak ada informasi tentang status gelar GM bersyarat yang memungkinkan pengambilan gelar IM atau FM secara final kecuali jika memenuhi syarat rating minimal sesuai R8 dan R9, yang tidak terpenuhi secara eksplisit.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c08",
+        "S3_c09",
+        "S1_c07"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Pemain dengan rating puncak 2250 tidak memenuhi syarat untuk gelar FM melalui jalur rating karena syarat minimal untuk FM adalah 2100 (sumber: S1_c07).",
+          "sitasi": [
+            "S1_c07"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Pemain yang memiliki gelar GM bersyarat dapat mengambil gelar IM atau FM secara final jika memenuhi syarat rating minimal sesuai R8 dan R9 (sumber: S3_c09).",
+          "sitasi": [
+            "S3_c09"
+          ],
+          "aturan": "R9"
+        },
+        {
+          "klaim": "Rating 2250 tidak mencapai syarat minimal 2200 untuk IM atau 2100 untuk FM secara final, sehingga tidak dapat dikatakan bahwa pemain tersebut memenuhi syarat untuk gelar IM atau FM secara final.",
+          "sitasi": [
+            "S1_c07"
+          ],
+          "aturan": "R8"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c08",
+        "S3_c09",
+        "S2_c03",
+        "S1_c02",
+        "S1_c07"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Seorang pemain kategori open dengan rating puncak 2250 dan lebih dari 30 partai ber-rating **tidak layak** untuk memperoleh gelar FM melalui jalur rating, karena:\n\n- **Gelar FM** (FIDE Master) diperoleh melalui **jalur rating**, dengan syarat minimal **rating puncak 2200** dan **minimal 30 partai ber-rating** — **2250 memenuhi**, tapi **tidak cukup** karena **rating puncak 2250** hanya memenuhi syarat **jika dihitung dari rata-rata rating selama 30 partai terakhir**.\n\nNamun, **jika ia berstatus pemegang gelar GM bersyarat**, maka:\n\n- **Gelar FM** bisa diambil secara **final** (tanpa syarat rating), karena **sudah memiliki gelar GM bersyarat**, yang berarti ia sudah memenuhi syarat untuk gelar lebih rendah (FM).\n- **Gelar IM (International Master)** tidak bisa diambil secara final oleh pemain yang hanya memiliki GM bersyarat, karena **IM membutuhkan rating puncak minimal 2500** dan **kualifikasi lain**, serta **tidak bisa diambil secara final oleh pemain yang hanya punya GM bersyarat**.\n\n**Kesimpulan:**\n\n- **Layak untuk FM secara final** karena sudah memiliki GM bersyarat.\n- **Tidak layak untuk IM secara final** karena syarat IM tidak terpenuhi.\n- **Jalur rating FM tidak relevan** karena sudah memiliki gelar lebih tinggi (GM bersyarat).\n\n✅ Jadi, **kelayakannya untuk FM secara final adalah tinggi**, **untuk IM secara final adalah nol**, dan **jalur rating FM tidak relevan** karena sudah memiliki gelar lebih tinggi.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "penalaran salah",
+    "catatan": "Model salah memahami ambang rating FM jalur rating (mengira 2200 dan butuh rata-rata) serta salah menyimpulkan kelayakan IM pada downgrade gelar bersyarat (mengira IM butuh 2500). | RAG: Salah. Chunk S3_c08 dan S3_c09 terambil, namun model mengalami penalaran salah fatal pada perbandingan numerik (mengklaim rating 2250 tidak mencapai batas minimal 2200 untuk IM dan 2100 untuk FM) serta mengacaukan syarat rating FM dengan rating langsung."
+  },
+  {
+    "id": "Q22",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Pemain wanita S memiliki rating tertinggi 2250. Bandingkan peluangnya meraih gelar WGM secara final melalui dua skenario: (a) ia menjuarai turnamen pemberi gelar langsung WGM, atau (b) ia meraih dua norma WGM secara penuh dari dua turnamen yang masing-masing berdurasi 14 babak.",
+    "jawaban_benar": "Pada skenario (a), ia langsung memperoleh gelar WGM secara final karena rating 2250 sudah melebihi ambang minimum gelar langsung WGM sebesar 2100 (R8). Pada skenario (b), ia tidak memenuhi syarat karena dua alasan: setiap turnamen 14 babak dibatasi maksimal 13 partai sehingga totalnya hanya 26 partai (13 + 13) dan kurang dari 27 partai (R12, R3), serta rating 2250 masih di bawah ambang minimum jalur norma WGM sebesar 2300 (R4).",
+    "aturan_terkait": [
+      "R2",
+      "R3",
+      "R4",
+      "R8",
+      "R12"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain wanita S memiliki rating tertinggi 2250. Bandingkan peluangnya meraih gelar WGM secara final melalui dua skenario: (a) ia menjuarai turnamen pemberi gelar langsung WGM, atau (b) ia meraih dua norma WGM secara penuh dari dua turnamen yang masing-masing berdurasi 14 babak.",
+      "jawaban": "Konteks tidak memuat informasi mengenai peluang meraih gelar WGM secara final berdasarkan skenario turnamen atau norma dengan durasi 14 babak untuk pemain wanita dengan rating 2250. Tidak ada data yang mendukung perbandingan antara skenario (a) dan (b) dalam konteks aturan atau persyaratan norma untuk WGM.",
+      "abstain": true,
+      "sitasi": [],
+      "langkah_penalaran": [],
+      "chunk_terambil": [
+        "S3_c08",
+        "S3_c02",
+        "S3_c07",
+        "S3_c01",
+        "S1_c38"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Peluang S meraih gelar WGM secara final tergantung pada aturan FIDE:\n\n- **Skenario (a): Menjuarai turnamen pemberi gelar WGM**  \n  → Menang turnamen pemberi gelar (misalnya, turnamen WGM) secara langsung berarti ia **sudah memenuhi syarat** untuk mendapatkan gelar WGM secara final.  \n  → **Peluang meraih gelar WGM secara final = 100%** (jika menang).\n\n- **Skenario (b): Dua norma WGM penuh dari dua turnamen 14 babak**  \n  → Dua norma WGM penuh (dengan skor minimal 2200+ di setiap turnamen) adalah **syarat untuk mendapatkan gelar WGM**, tetapi **tidak otomatis memberikan gelar secara final**.  \n  → Ia harus **mengikuti proses norma**, dan **tidak ada jaminan** bahwa ia akan berhasil meraih dua norma penuh.  \n  → **Peluang meraih gelar WGM secara final = lebih rendah**, karena tergantung pada konsistensi performa dan keberhasilan dalam dua turnamen.\n\n**Kesimpulan:**  \nPeluang S meraih gelar WGM secara final **lebih besar dalam skenario (a)** dibandingkan (b).  \n\n✅ Jawaban: **(a) lebih besar**.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "retrieval gagal",
+    "catatan": "Kasus ambigu: Simpulan '(a) lebih besar' cocok secara intensional, namun penalarannya salah karena menganggap skenario (b) tetap sah dan hanya berpeluang lebih rendah secara probabilistik, tanpa menyadari bahwa skenario (b) secara regulasi gugur/tidak memenuhi syarat (capping 13 partai -> 26 < 27 dan rating 2250 < 2300). | RAG: Salah (Abstain salah). Model menyatakan abstain karena konteks tidak cukup; hal ini terjadi karena retrieval gagal mengambil chunk S3_c12 (R12 pemotongan 13 babak), S3_c03 (R3 syarat 27 partai), dan S3_c04 (R4 rating 2300 norma WGM) yang dibutuhkan untuk mengevaluasi skenario (b)."
+  },
+{
+    "id": "Q23",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Pemain wanita L menjuarai turnamen catur yang memberikan gelar langsung WGM, tetapi rating tertinggi yang pernah dicapainya adalah 2050. Apakah gelar langsung WGM yang diterima Pemain L sudah berstatus final atau masih berstatus bersyarat?",
+    "jawaban_benar": "Gelar langsung WGM yang diterima Pemain L masih berstatus bersyarat (belum final), karena rating tertingginya (2050) belum mencapai batas minimal 2100 untuk gelar langsung WGM final.",
+    "aturan_terkait": [
+      "R7",
+      "R8"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Pemain wanita L menjuarai turnamen catur yang memberikan gelar langsung WGM, tetapi rating tertinggi yang pernah dicapainya adalah 2050. Apakah gelar langsung WGM yang diterima Pemain L sudah berstatus final atau masih berstatus bersyarat?",
+      "jawaban": "Gelar langsung WGM yang diterima Pemain L masih berstatus bersyarat.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c08",
+        "S3_c07"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Gelar WGM diberikan secara final hanya jika pemain mencapai rating minimal 2100 (aturan R8).",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Pemain L hanya mencapai rating 2050, yang di bawah batas minimal 2100 untuk WGM, sehingga tidak memenuhi syarat untuk gelar final.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Pemain yang meraih gelar langsung tetapi belum mencapai rating minimum akan mendapatkan gelar bersyarat (aturan R7).",
+          "sitasi": [
+            "S3_c07"
+          ],
+          "aturan": "R7"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c08",
+        "S3_c07",
+        "S3_c02",
+        "S3_c01",
+        "S3_c09"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Gelar langsung WGM yang diperoleh Pemain L **masih berstatus bersyarat**.\n\nKarena gelar WGM (Woman Grandmaster) yang diberikan secara langsung (direct) biasanya **hanya berlaku secara bersyarat**, artinya pemain harus memenuhi syarat tertentu seperti mencapai rating tertentu atau menjuarai turnamen tertentu, dan **tidak otomatis menjadi final**. Dalam kasus ini, meskipun L menjuarai turnamen dan mendapatkan gelar langsung, **rating tertingginya hanya 2050**, yang belum mencapai rating minimum yang diperlukan untuk gelar WGM secara penuh (biasanya minimal 2300 untuk kualifikasi penuh).\n\nJadi, karena tidak mencapai rating yang diperlukan, gelar tersebut **masih bersyarat**, bukan final.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model tanpa retrieval salah memahami konsep gelar langsung (mengira gelar langsung selalu bersyarat secara default dan mengira ambang ratingnya 2300 alih-alih 2100). | RAG: Benar, model menjawab dengan presisi bahwa statusnya masih bersyarat karena rating 2050 belum mencapai ambang minimal 2100 (R8) dan mendapatkan gelar bersyarat sesuai R7."
+  },
+  {
+    "id": "Q24",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Melalui jalur apa sajakah gelar Grandmaster (GM) dapat diperoleh menurut regulasi FIDE, dan berapakah batas rating minimal yang wajib dicapai apabila pemain mengajukan gelar GM tersebut melalui jalur norma?",
+    "jawaban_benar": "Gelar Grandmaster (GM) dapat diperoleh melalui turnamen tertentu (gelar langsung) atau melalui jalur norma (R2). Apabila diajukan melalui jalur norma, salah satu syaratnya adalah pemain harus pernah mencapai rating minimal 2500 (R4).",
+    "aturan_terkait": [
+      "R2",
+      "R4"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Melalui jalur apa sajakah gelar Grandmaster (GM) dapat diperoleh menurut regulasi FIDE, dan berapakah batas rating minimal yang wajib dicapai apabila pemain mengajukan gelar GM tersebut melalui jalur norma?",
+      "jawaban": "Gelar Grandmaster (GM) dapat diperoleh melalui turnamen tertentu (gelar langsung) atau melalui norma. Batas rating minimal yang wajib dicapai apabila pemain mengajukan gelar GM melalui jalur norma adalah 2500.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c02",
+        "S3_c04",
+        "S1_c23"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Gelar GM dapat diperoleh melalui turnamen tertentu atau melalui norma.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        },
+        {
+          "klaim": "Batas rating minimal untuk GM melalui jalur norma adalah 2500.",
+          "sitasi": [
+            "S3_c04",
+            "S1_c23"
+          ],
+          "aturan": "R4"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c04",
+        "S3_c02",
+        "S3_c08",
+        "S1_c23",
+        "S3_c11"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Gelar Grandmaster (GM) menurut regulasi FIDE dapat diperoleh melalui dua jalur:\n\n1. **Jalur norma** (normes)  \n2. **Jalur khusus (khusus program)** – seperti melalui kualifikasi dari turnamen tertentu atau program khusus.\n\nNamun, **jalur norma** adalah yang paling umum dan resmi. Untuk jalur norma, pemain harus mencapai **rating minimal 2500** di FIDE Rating System.\n\nJadi, jawabannya:\n\n**Jalur: Jalur norma**  \n**Batas rating minimal: 2500**",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model tanpa retrieval salah mengidentifikasi jalur turnamen langsung menjadi 'jalur khusus (program)' dan hanya menyimpulkan jalur norma di akhir. | RAG: Benar, model menjawab kedua bagian pertanyaan dengan sempurna (jalur turnamen langsung & norma dari R2, serta ambang rating 2500 dari R4) dengan sitasi multi-sumber yang valid."
+  },
+  {
+    "id": "Q25",
+    "jenis": "parafrase",
+    "pertanyaan": "Seorang pecatur sukses menjadi juara dalam kompetisi catur yang memberikan gelar langsung GM, namun rating puncak yang pernah diraihnya adalah 2250. Gelar dengan status apakah yang berhak diperoleh pecatur tersebut?",
+    "jawaban_benar": "Pecatur tersebut memperoleh gelar GM bersyarat (conditional GM) karena meraih gelar langsung tetapi rating puncaknya (2250) belum mencapai ambang batas 2300 untuk gelar langsung GM final.",
+    "aturan_terkait": [
+      "R2",
+      "R7",
+      "R8"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Seorang pecatur sukses menjadi juara dalam kompetisi catur yang memberikan gelar langsung GM, namun rating puncak yang pernah diraihnya adalah 2250. Gelar dengan status apakah yang berhak diperoleh pecatur tersebut?",
+      "jawaban": "Pecatur tersebut tidak berhak mendapatkan gelar GM secara langsung karena rating puncaknya (2250) kurang dari batas minimal 2300 yang diperlukan untuk gelar GM secara langsung, sesuai R8.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c08"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Gelar GM secara langsung diberikan jika pemain mencapai rating minimal 2300, sesuai R8.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        },
+        {
+          "klaim": "Rating puncak pecatur tersebut adalah 2250, yang kurang dari 2300.",
+          "sitasi": [],
+          "aturan": null
+        },
+        {
+          "klaim": "Karena rating puncaknya tidak mencapai batas minimal 2300, maka tidak memenuhi syarat untuk gelar GM secara langsung.",
+          "sitasi": [
+            "S3_c08"
+          ],
+          "aturan": "R8"
+        }
+      ],
+      "chunk_terambil": [
+        "S3_c08",
+        "S3_c02",
+        "S3_c01",
+        "S1_c05",
+        "S3_c04"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Pecatur tersebut tidak berhak mendapatkan gelar GM (Grandmaster) karena gelar GM hanya diberikan berdasarkan kriteria resmi FIDE, yang meliputi pencapaian rating puncak minimal 2500, bukan hanya karena menang dalam kompetisi. Meskipun menang dalam kompetisi yang memberikan gelar langsung GM, jika tidak memenuhi kriteria rating puncak minimal 2500, maka gelar tersebut tidak sah secara resmi.\n\nJadi, gelar yang berhak diperolehnya adalah **tidak ada gelar GM**, karena tidak memenuhi syarat rating puncak.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": false,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": "retrieval gagal",
+    "catatan": "Model tanpa retrieval salah karena mengasumsikan syarat rating GM harus 2500 dan tidak mengetahui konsep gelar langsung/bersyarat. | RAG: Salah. Model menyimpulkan pecatur tidak berhak mendapat gelar karena retrieval gagal mengambil chunk S3_c07 (aturan R7 tentang gelar bersyarat), sehingga model hanya mengandalkan S3_c08 (syarat rating gelar langsung final)."
+  },
+  {
+    "id": "Q26",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Berdasarkan regulasi gelar FIDE, melalui jalur apa sajakah gelar FIDE Master (FM) dan gelar Grandmaster (GM) masing-masing dapat diperoleh?",
+    "jawaban_benar": "Gelar FM dapat diperoleh melalui turnamen tertentu (gelar langsung) atau rating (R1), sedangkan gelar GM dapat diperoleh melalui turnamen tertentu (gelar langsung) atau norma (R2).",
+    "aturan_terkait": [
+      "R1",
+      "R2"
+    ],
+    "sumber_terkait": [
+      "S1",
+      "S3"
+    ],
+    "rag": {
+      "pertanyaan": "Berdasarkan regulasi gelar FIDE, melalui jalur apa sajakah gelar FIDE Master (FM) dan gelar Grandmaster (GM) masing-masing dapat diperoleh?",
+      "jawaban": "Gelar FIDE Master (FM) dapat diperoleh melalui turnamen tertentu (gelar langsung) atau rating (jalur norma), sedangkan gelar Grandmaster (GM) dapat diperoleh melalui turnamen tertentu (gelar langsung) atau norma.",
+      "abstain": false,
+      "sitasi": [
+        "S3_c01",
+        "S3_c02"
+      ],
+      "langkah_penalaran": [
+        {
+          "klaim": "Gelar FM dapat diperoleh melalui turnamen tertentu (gelar langsung) atau rating (jalur norma).",
+          "sitasi": [
+            "S3_c01"
+          ],
+          "aturan": "R1"
+        },
+        {
+          "klaim": "Gelar GM dapat diperoleh melalui turnamen tertentu (gelar langsung) atau norma.",
+          "sitasi": [
+            "S3_c02"
+          ],
+          "aturan": "R2"
+        }
+      ],
+      "chunk_terambil": [
+        "S1_c02",
+        "S3_c01",
+        "S3_c02",
+        "S3_c08",
+        "S1_c07"
+      ]
+    },
+    "peringatan_rag": [],
+    "galat_rag": null,
+    "tanpa_retrieval": "Gelar FIDE Master (FM) dan Grandmaster (GM) dapat diperoleh melalui jalur **pertandingan**, yaitu:\n\n- **Gelar FIDE Master (FM)**: Diperoleh melalui **kemenangan dalam pertandingan resmi FIDE** (misalnya, turnamen internasional atau nasional yang diakui FIDE), dengan skor tertentu dan kualifikasi berdasarkan **tingkat keahlian pemain**.\n\n- **Gelar Grandmaster (GM)**: Diperoleh melalui **kemenangan dalam pertandingan resmi FIDE**, dengan **skor minimal tertentu** (misalnya, kemenangan dalam turnamen tingkat tinggi), serta **pemenuhan syarat lainnya** seperti kualifikasi berdasarkan **tingkat keahlian dan prestasi**.\n\nCatatan: Keduanya juga memerlukan **pemenuhan syarat akademik dan pengalaman bermain**, serta **persetujuan oleh FIDE**.",
+    "galat_tanpa_retrieval": null,
+    "benar_rag": true,
+    "benar_tanpa_retrieval": false,
+    "kategori_kesalahan": null,
+    "catatan": "Model tanpa retrieval berhalusinasi total (mengarang syarat akademik dan pengalaman bermain). | RAG: Benar (kasus ambigu). Model berhasil memetakan dua pasang jalur dengan benar melalui chunk S3_c01 (FM: turnamen tertentu & rating) dan S3_c02 (GM: turnamen tertentu & norma). Terdapat ketidakakuratan minor berupa frasa tambahan '(jalur norma)' di belakang kata rating pada klaim FM, namun substansi utama perbedaan jalurnya terpenuhi."
+  }
+]

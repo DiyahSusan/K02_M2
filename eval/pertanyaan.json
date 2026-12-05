@@ -174,5 +174,37 @@
     "jawaban_benar": "Pada skenario (a), ia langsung memperoleh gelar WGM secara final karena rating 2250 sudah melebihi ambang minimum gelar langsung WGM sebesar 2100 (R8). Pada skenario (b), ia tidak memenuhi syarat karena dua alasan: setiap turnamen 14 babak dibatasi maksimal 13 partai sehingga totalnya hanya 26 partai (13 + 13) dan kurang dari 27 partai (R12, R3), serta rating 2250 masih di bawah ambang minimum jalur norma WGM sebesar 2300 (R4).",
     "aturan_terkait": ["R2", "R3", "R4", "R8", "R12"],
     "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q23",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Pemain wanita L menjuarai turnamen catur yang memberikan gelar langsung WGM, tetapi rating tertinggi yang pernah dicapainya adalah 2050. Apakah gelar langsung WGM yang diterima Pemain L sudah berstatus final atau masih berstatus bersyarat?",
+    "jawaban_benar": "Gelar langsung WGM yang diterima Pemain L masih berstatus bersyarat (belum final), karena rating tertingginya (2050) belum mencapai batas minimal 2100 untuk gelar langsung WGM final.",
+    "aturan_terkait": ["R7", "R8"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q24",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Melalui jalur apa sajakah gelar Grandmaster (GM) dapat diperoleh menurut regulasi FIDE, dan berapakah batas rating minimal yang wajib dicapai apabila pemain mengajukan gelar GM tersebut melalui jalur norma?",
+    "jawaban_benar": "Gelar Grandmaster (GM) dapat diperoleh melalui turnamen tertentu (gelar langsung) atau melalui jalur norma (R2). Apabila diajukan melalui jalur norma, salah satu syaratnya adalah pemain harus pernah mencapai rating minimal 2500 (R4).",
+    "aturan_terkait": ["R2", "R4"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q25",
+    "jenis": "parafrase",
+    "pertanyaan": "Seorang pecatur sukses menjadi juara dalam kompetisi catur yang memberikan gelar langsung GM, namun rating puncak yang pernah diraihnya adalah 2250. Gelar dengan status apakah yang berhak diperoleh pecatur tersebut?",
+    "jawaban_benar": "Pecatur tersebut memperoleh gelar GM bersyarat (conditional GM) karena meraih gelar langsung tetapi rating puncaknya (2250) belum mencapai ambang batas 2300 untuk gelar langsung GM final.",
+    "aturan_terkait": ["R2", "R7", "R8"],
+    "sumber_terkait": ["S1", "S3"]
+  },
+  {
+    "id": "Q26",
+    "jenis": "multi_sumber",
+    "pertanyaan": "Berdasarkan regulasi gelar FIDE, melalui jalur apa sajakah gelar FIDE Master (FM) dan gelar Grandmaster (GM) masing-masing dapat diperoleh?",
+    "jawaban_benar": "Gelar FM dapat diperoleh melalui turnamen tertentu (gelar langsung) atau rating (R1), sedangkan gelar GM dapat diperoleh melalui turnamen tertentu (gelar langsung) atau norma (R2).",
+    "aturan_terkait": ["R1", "R2"],
+    "sumber_terkait": ["S1", "S3"]
   }
 ]
